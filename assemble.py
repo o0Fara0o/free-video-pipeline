@@ -184,11 +184,13 @@ def main():
             p = int((t + q["t0"]) * SR); fx[p:p + len(e)] += e[:max(0, n - p)]
         d = ding(); p = int((t + 0.05) * SR); fx[p:p + len(d)] += d[:max(0, n - p)]
         t += durs[i]
-    pool = [q["a"] for i in range(1, N - 1) for q in (all_shots[i] or []) if q["kind"] == "img"]
-    seen = []; [seen.append(x) for x in pool if all(x is not y for y in seen)]
+    seen = []
+    for i in range(1, N - 1):
+        im = next((q["a"] for q in (all_shots[i] or []) if q["kind"] == "img"), None)
+        if im is not None: seen.append(im)
     for i in (0, N - 1):
         if all_shots[i] is None:
-            assets = [("img", x) for x in (seen[::2] + seen[1::2])] or [("img", gradient(*SL[i]["c"]))]
+            assets = [("img", x) for x in seen] or [("img", gradient(*SL[i]["c"]))]
             all_shots[i] = plan(i, durs[i], assets); t0 = starts[i]
             for q in all_shots[i]:
                 if i == 0 and q["k"] == 0: continue

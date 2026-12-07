@@ -127,12 +127,18 @@ def lic_check(fname):
 
 
 def wikipedia(q, want=3):
-    r = S.get("https://en.wikipedia.org/w/api.php", timeout=30, params=dict(action="query", generator="search", gsrsearch=q, gsrlimit=5, prop="pageimages",
-              piprop="name|thumbnail", pithumbsize=1600, format="json")).json()
-    n = 0
-    for pg in sorted(r.get("query", {}).get("pages", {}).values(), key=lambda x: x.get("index", 99)):
+    base = dict(action="query", prop="pageimages", piprop="name|thumbnail", pithumbsize=1600, format="json")
+    pages = []
+    r = S.get("https://en.wikipedia.org/w/api.php", timeout=30, params={**base, "titles": q, "redirects": 1}).json()  # exact article first
+    pages += list(r.get("query", {}).get("pages", {}).values())
+    if len(pages) < 2:
+        r = S.get("https://en.wikipedia.org/w/api.php", timeout=30, params={**base, "generator": "search", "gsrsearch": q, "gsrlimit": 3}).json()
+        pages += sorted(r.get("query", {}).get("pages", {}).values(), key=lambda x: x.get("index", 99))
+    n = 0; seen = set()
+    for pg in pages:
         th = pg.get("thumbnail"); name = pg.get("pageimage", "")
-        if not th or not re.search(r"\.(jpe?g|png)$", name, re.I) or th.get("width", 0) < 700: continue
+        if not th or name in seen or not re.search(r"\.(jpe?g|png)$", name, re.I) or th.get("width", 0) < 700: continue
+        seen.add(name)
         try:
             ok, cr = lic_check(name)
             if not ok: continue
@@ -142,7 +148,6 @@ def wikipedia(q, want=3):
 
 
 for name, fn in (("ai", lambda: gen_images(2)),
-                 ("hf", hf_image),
                  ("wikipedia", lambda: sl["wiki_query"] and wikipedia(sl["wiki_query"], 3)),
                  ("wiki-img", lambda: sl["wiki_query"] and len([f for f in os.listdir(D) if f.startswith("b_")]) < 2 and wiki(sl["wiki_query"], "img", 2)),
                  ("nasa-img", lambda: sl["nasa_query"] and nasa(sl["nasa_query"], "image", 2)),

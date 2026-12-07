@@ -115,7 +115,10 @@ jobs:
           git add logs history.json && git commit -m "run ${{ github.run_number }}" || true
           git pull --rebase || true
           git push || true
-      - name: Release
+      - uses: actions/upload-artifact@v4
         if: success()
+        with: { name: final-video, path: "out/video.mp4\nout/thumbnail.jpg\nout/meta.json", retention-days: 14 }
+      - name: Release (manual runs only)
+        if: ${{ success() && github.event_name == 'workflow_dispatch' }}
         env: { GH_TOKEN: "${{ github.token }}" }
         run: gh release create "ep-${{ github.run_number }}" out/video.mp4 out/thumbnail.jpg out/meta.json out/script.txt --title "Episode ${{ github.run_number }}" --notes "Gemini 3.8 Flash TTS narration"
