@@ -1,0 +1,120 @@
+name: Daily Persian video
+on:
+  schedule:
+    - cron: "30 15 * * *"   # 19:00 Tehran
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: "Upload to YouTube"
+        type: choice
+        options: ["false", "true"]
+        default: "false"
+permissions:
+  contents: write
+concurrency: daily-video
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      slides: ${{ steps.p.outputs.slides }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - id: p
+        run: python plan.py
+        env: { GEMINI_API_KEYS: "${{ secrets.GEMINI_API_KEYS }}" }
+      - uses: actions/upload-artifact@v4
+        with: { name: episode, path: out/episode.json }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: logs-plan, path: out/logs/ }
+  media:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        slide: ${{ fromJSON(needs.plan.outputs.slides) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          sudo apt-get update -y && sudo apt-get install -y ffmpeg
+          pip install requests
+      - uses: actions/download-artifact@v4
+        with: { name: episode, path: out }
+      - run: python media.py ${{ matrix.slide }}
+        env:
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "media-${{ matrix.slide }}", path: "out/media/s${{ matrix.slide }}/" }
+  tts:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        slide: ${{ fromJSON(needs.plan.outputs.slides) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests numpy
+      - uses: actions/download-artifact@v4
+        with: { name: episode, path: out }
+      - run: python tts_slide.py ${{ matrix.slide }}
+        env: { GEMINI_API_KEYS: "${{ secrets.GEMINI_API_KEYS }}" }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "tts-${{ matrix.slide }}", path: "out/tts/s${{ matrix.slide }}/" }
+  assemble:
+    needs: [media, tts]
+    if: ${{ always() && needs.tts.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          sudo apt-get update -y && sudo apt-get install -y ffmpeg
+          pip install pillow numpy arabic-reshaper python-bidi requests
+      - uses: actions/download-artifact@v4
+        with: { name: episode, path: out }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "media-*", path: out/media }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "tts-*", path: out/tts }
+      - run: python assemble.py
+      - name: Upload to YouTube
+        if: ${{ github.event_name == 'schedule' || inputs.upload == 'true' }}
+        run: python upload.py
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY || 'private' }}
+      - name: Save history and logs
+        if: always()
+        run: |
+          mkdir -p logs && : > logs/run_log.txt
+          for f in out/logs/*.log out/media/*/media.log out/tts/*/tts.log; do [ -f "$f" ] && { echo "== $f"; cat "$f"; } >> logs/run_log.txt; done
+          python - <<'PY'
+          import json, os, datetime
+          if os.path.exists("out/episode.json"):
+              ep = json.load(open("out/episode.json")); h = json.load(open("history.json")) if os.path.exists("history.json") else []
+              h.append({"date": str(datetime.date.today()), "topic": ep.get("topic", ""), "title": ep.get("yt_title", "")}); json.dump(h[-200:], open("history.json", "w"), ensure_ascii=False, indent=1)
+          PY
+          git config user.name github-actions && git config user.email actions@users.noreply.github.com
+          git add logs history.json && git commit -m "run ${{ github.run_number }}" || true
+          git pull --rebase || true
+          git push || true
+      - name: Release
+        if: success()
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release create "ep-${{ github.run_number }}" out/video.mp4 out/thumbnail.jpg out/meta.json out/script.txt --title "Episode ${{ github.run_number }}" --notes "Gemini 3.8 Flash TTS narration"

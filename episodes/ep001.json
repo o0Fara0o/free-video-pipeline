@@ -1,0 +1,86 @@
+{
+ "topic": "honey, octopus, venus, banana, qanat",
+ "yt_title": "۵ حقیقت عجیب که باور نمی‌کنی! 🤯",
+ "yt_description": "پنج حقیقت شگفت‌انگیز و واقعی که احتمالاً نمی‌دونستی! کدومش برات جالب‌تر بود؟",
+ "tags": [
+  "حقایق جالب",
+  "علمی",
+  "شگفت‌انگیز",
+  "fun facts",
+  "persian",
+  "farsi",
+  "shorts"
+ ],
+ "slides": [
+  {
+   "kind": "hook",
+   "badge": "!",
+   "title": "باورت می‌شه؟!",
+   "speech": "سلام رفیق! پنج تا حقیقت عجیب برات دارم که حتماً نشنیدی! بزن بریم!",
+   "style": "Super excited, playful, friendly Tehrani accent, fast pace",
+   "image_prompt": "Colorful surprised face, confetti, vibrant pop illustration",
+   "wiki_query": "",
+   "nasa_query": ""
+  },
+  {
+   "kind": "fact",
+   "badge": "۱",
+   "title": "عسل هیچ‌وقت خراب نمی‌شه!",
+   "speech": "یک: عسل هیچ‌وقت خراب نمی‌شه! توی مقبره‌های مصر عسلی پیدا کردن که هزاران ساله، و هنوز خوردنیه!",
+   "style": "Amazed and playful, friendly Tehrani accent, fast pace",
+   "image_prompt": "Golden honey dripping from a wooden dipper, macro photo, warm light",
+   "wiki_query": "honey jar",
+   "nasa_query": ""
+  },
+  {
+   "kind": "fact",
+   "badge": "۲",
+   "title": "اختاپوس سه تا قلب داره!",
+   "speech": "دو: اختاپوس سه تا قلب داره! دو تا برای آبشش‌ها، یکی برای بدن. خونش هم آبیه!",
+   "style": "Mysterious then amazed, playful, fast pace",
+   "image_prompt": "Glowing octopus underwater with a blue glowing heart, vibrant digital art",
+   "wiki_query": "octopus",
+   "nasa_query": ""
+  },
+  {
+   "kind": "fact",
+   "badge": "۳",
+   "title": "روز زهره از سالش بیشتره!",
+   "speech": "سه: روز زهره از سالش بیشتره! دویست و چهل و سه روز طول می‌کشه دور خودش بچرخه، ولی دور خورشید فقط دویست و بیست و پنج روز!",
+   "style": "Wonder and excitement, space secret to a friend, fast pace",
+   "image_prompt": "The planet Venus glowing orange with clouds in dark space, cinematic",
+   "wiki_query": "Venus planet",
+   "nasa_query": "Venus"
+  },
+  {
+   "kind": "fact",
+   "badge": "۴",
+   "title": "موز در اصل یه توته!",
+   "speech": "چهار: موز از نظر گیاه‌شناسی توته! ولی توت‌فرنگی نه! عجیبه، نه؟",
+   "style": "Cheeky, funny and playful, fast pace",
+   "image_prompt": "Bunch of bananas with berries on a bright yellow background, playful food photo",
+   "wiki_query": "banana",
+   "nasa_query": ""
+  },
+  {
+   "kind": "fact",
+   "badge": "۵",
+   "title": "قنات؛ معجزه‌ی بدون پمپ",
+   "speech": "پنج، مخصوص خودمون: قنات! بیش از دو هزار و پانصد سال پیش، ایرانی‌ها بدون پمپ، آب رو کیلومترها دور می‌بردن. چه نبوغی!",
+   "style": "Proud, warm and inspired, fast pace",
+   "image_prompt": "Ancient Persian qanat underground water channel with light shafts in desert, cinematic",
+   "wiki_query": "qanat Iran",
+   "nasa_query": ""
+  },
+  {
+   "kind": "outro",
+   "badge": "؟",
+   "title": "کدومش بیشتر شگفت‌زده‌ات کرد؟",
+   "speech": "کدومش بیشتر شگفت‌زده‌ات کرد؟ تو کامنت‌ها بگو، و برای یه دوست کنجکاو بفرست!",
+   "style": "Warm, cheerful and inviting, fast pace",
+   "image_prompt": "Friendly glowing question mark with sparkles, colorful gradient",
+   "wiki_query": "",
+   "nasa_query": ""
+  }
+ ]
+}
