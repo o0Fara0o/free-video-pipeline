@@ -37,8 +37,19 @@ def lic_check(fname):
     return (bool(re.search(r"CC0|Public domain|PD|CC BY", lic)) and not re.search(r"NC|ND", lic)), f"{fname} - {art} ({lic}) via Wikimedia"
 
 
+def resolve(q):
+    try:
+        r = S.get("https://en.wikipedia.org/w/api.php", params=dict(action="query", titles=q, redirects=1, format="json"), timeout=20).json()
+        if "-1" not in r["query"]["pages"]: return q
+        o = S.get("https://en.wikipedia.org/w/api.php", params=dict(action="opensearch", search=q, limit=1, format="json"), timeout=20).json()
+        if o[1]: return o[1][0]
+        o = S.get("https://en.wikipedia.org/w/api.php", params=dict(action="query", list="search", srsearch=q, srlimit=1, format="json"), timeout=20).json()
+        return o["query"]["search"][0]["title"] if o["query"]["search"] else q
+    except Exception: return q
+
+
 def wikipedia(q, want=4):
-    api = "https://en.wikipedia.org/w/api.php"; n = 0; seen = set()
+    q = resolve(q); api = "https://en.wikipedia.org/w/api.php"; n = 0; seen = set()
     def one(name, url):
         nonlocal n
         if name in seen: return
@@ -200,11 +211,12 @@ def judge(cands):
     for n, c in enumerate(cands):
         try: parts += [{"text": f"Image {n}:"}, {"inline_data": {"mime_type": "image/jpeg", "data": thumb(c)}}]
         except Exception as e: log(f"thumb fail {n}: {e}"); parts += [{"text": f"Image {n}: (unreadable, score 0)"}]
-    for m in models[:3]:
-        for k in (ks[i % len(ks):] + ks[:i % len(ks)])[:3]:
-            try: r = gpost(k, m, {"contents": [{"role": "user", "parts": parts}], "generationConfig": {"responseMimeType": "application/json", "temperature": 0}}, 150)
+    for m in (models[:3] + [x for x in models[3:] if "lite" not in x][:3]):
+        for k in (ks[i % len(ks):] + ks[:i % len(ks)])[:2]:
+            try: r = gpost(k, m, {"contents": [{"role": "user", "parts": parts}], "generationConfig": {"responseMimeType": "application/json", "temperature": 0}}, 90)
             except Exception as e: log(f"judge net error {e}"); continue
-            if r.status_code != 200: log(f"judge {m} HTTP {r.status_code} {r.text[:100]}".replace("\n", " ")); continue
+            if r.status_code != 200:
+                log(f"judge {m} HTTP {r.status_code}"); time.sleep(4 if r.status_code in (429, 503) else 0); continue
             try:
                 arr = json.loads(re.sub(r"^```(?:json)?|```$", "", r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()).strip())
                 sc = {int(x["i"]): float(x["score"]) for x in arr}; log(f"judge ok via {m}"); return sc
@@ -217,12 +229,13 @@ qs = [s.get("q") for s in shots if s.get("q")][:4]; main_q = sl.get("wiki_query"
 steps = []
 if main_q: steps.append(("wikipedia", lambda: wikipedia(main_q, 4)))
 for q in qs[:3]:
+    if q != main_q: steps.append((f"wikipedia:{q}", lambda q=q: wikipedia(q, 2)))
+for q in qs[:3]:
     steps += [(f"commons:{q}", lambda q=q: commons(q, 2)), (f"openverse:{q}", lambda q=q: openverse(q, 2)), (f"pexels:{q}", lambda q=q: (pexels(q), pixabay(q)))]
 if sl.get("nasa_query"): steps.append(("nasa", lambda: nasa(sl["nasa_query"], 2)))
 ps = [s.get("p") for s in shots if s.get("p")] or [sl.get("image_prompt", "")]
 suffix = ". Vertical 9:16, vivid, photorealistic, sharp, no text, no letters, no watermark."
-steps += [("gemini-img", lambda: gemini_image(ps[0] + suffix)), ("openrouter-img", lambda: openrouter(ps[0] + suffix)), ("pollinations-1", lambda: pollinations(ps[0] + suffix))]
-if len(ps) > 1: steps.append(("pollinations-2", lambda: pollinations(ps[1] + suffix)))
+steps += [("gemini-img", lambda: gemini_image(ps[0] + suffix))]
 for name, fn in steps:
     try: fn()
     except Exception as e: log(f"{name} failed: {str(e)[:120]}")
