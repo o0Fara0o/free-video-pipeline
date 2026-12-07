@@ -43,14 +43,15 @@ jobs:
         with: { python-version: "3.12" }
       - run: |
           sudo apt-get update -y && sudo apt-get install -y ffmpeg
-          pip install requests
+          pip install requests pillow
       - uses: actions/download-artifact@v4
         with: { name: episode, path: out }
       - run: python media.py ${{ matrix.slide }}
         env:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-          HF_TOKENS: ${{ secrets.HF_TOKENS }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          OPENROUTER_KEYS: ${{ secrets.OPENROUTER_KEYS }}
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "media-${{ matrix.slide }}", path: "out/media/s${{ matrix.slide }}/" }

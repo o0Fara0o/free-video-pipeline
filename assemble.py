@@ -66,20 +66,15 @@ class Clip:
 
 
 def load_assets(i):
-    d = f"out/media/media-{i}"; gen, web, clips = [], [], []
-    for f in sorted(glob.glob(d + "/*")):
+    d = f"out/media/media-{i}"; out = []
+    for f in sorted(glob.glob(d + "/*")):   # file names start with the judge rank: 0_, 1_, 2_ ...
         b = os.path.basename(f)
         try:
-            if f.endswith(".mp4"): clips.append(("clip", Clip(f)))
-            elif f.endswith((".png", ".jpg", ".jpeg")):
-                im = cover(Image.open(f).convert("RGB")); (gen if b.startswith("a_") else web).append(("img", im))
+            if f.endswith(".mp4"): out.append(("clip", Clip(f)))
+            elif f.endswith((".png", ".jpg", ".jpeg")): out.append(("img", cover(Image.open(f).convert("RGB"))))
         except Exception as e: log(f"asset skip {b}: {e}")
-    out = []
-    for k in range(max(len(gen), len(web), len(clips))):
-        for lst in (gen, clips, web):
-            if k < len(lst): out.append(lst[k])
     if not out: out = [("img", gradient(*SL[i]["c"]))]
-    log(f"slide {i}: {len(gen)} AI img, {len(web)} web img, {len(clips)} clips")
+    log(f"slide {i}: {len(out)} judged assets")
     return out
 
 
