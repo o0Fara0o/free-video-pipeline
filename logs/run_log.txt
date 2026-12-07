@@ -1,15 +1,15 @@
 == out/logs/assemble.log
-total 52.8s, slides [5.7, 8.0, 7.3, 10.0, 5.8, 11.2, 4.7]
+total 52.2s, slides [5.5, 8.1, 6.7, 10.0, 5.8, 11.1, 5.0]
 slide 1: 2 judged assets
 slide 2: 4 judged assets
-slide 3: 4 judged assets
-slide 4: 2 judged assets
+slide 3: 2 judged assets
+slide 4: 3 judged assets
 slide 5: 2 judged assets
 ffmpeg exit 0
 == out/media/media-0/media.log
 hook/outro: visuals come from the fact slides
 == out/media/media-1/media.log
-wikipedia 'honey jar': 0
+wikipedia 'Honey Jar Project': 0
 commons 'honey jar': 2
 openverse 'honey jar': 2
 key#0: valid
@@ -22,10 +22,6 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-openrouter free image models: []
-openrouter free image models: []
-pollinations HTTP 503
-pollinations HTTP 402
 candidates: 4 -> ['cm', 'ov']
 key#0: valid
 key#1: INVALID
@@ -36,21 +32,20 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-judge gemini-3.8-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.8-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.8-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.7-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=150)
-judge gemini-3.7-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.6-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.6-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.6-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge unavailable: falling back to source heuristics
-score    6 cm    01_cm.jpg | Three French monofloral honey jars.jpg - Hayden Soloviev (CC
-score    6 cm    02_cm.jpg | Selection of creamed honey jars from Europe.jpg - Hayden Sol
-score    5 ov    03_ov.jpg | Big Honey Jar - Alabama Extension (CC CC0) via Openverse
-score    5 ov    04_ov.jpg | Small Honey Jar with Honeycomb - Alabama Extension (CC CC0) 
-slide 1: kept 2 of 4: [('cm', 6), ('cm', 6)]
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge gemini-3.6-flash HTTP 503
+judge gemini-3.6-flash HTTP 503
+judge gemini-3.5-flash HTTP 503
+judge gemini-3.5-flash HTTP 503
+judge ok via gemini-3-flash-preview
+score  7.0 ov    04_ov.jpg | Small Honey Jar with Honeycomb - Alabama Extension (CC CC0) 
+score  6.0 ov    03_ov.jpg | Big Honey Jar - Alabama Extension (CC CC0) via Openverse
+score  4.0 cm    01_cm.jpg | Three French monofloral honey jars.jpg - Hayden Soloviev (CC
+score  3.0 cm    02_cm.jpg | Selection of creamed honey jars from Europe.jpg - Hayden Sol
+slide 1: kept 2 of 4: [('ov', 7.0), ('ov', 6.0)]
 == out/media/media-2/media.log
 wikipedia 'octopus': 4
 commons 'octopus': 2
@@ -65,10 +60,6 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-openrouter free image models: []
-openrouter free image models: []
-pollinations HTTP 503
-pollinations HTTP 402
 candidates: 8 -> ['cm', 'ov', 'wp']
 key#0: valid
 key#1: INVALID
@@ -79,27 +70,26 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-judge gemini-3.8-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.8-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.8-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.7-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.7-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.7-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.6-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.6-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.6-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge unavailable: falling back to source heuristics
-score    7 wp    01_wp.jpg | Octopus2.jpg - albert kok (CC BY-SA 3.0) via Wikimedia
-score    7 wp    02_wp.jpg | AMI - Oktopusvase.jpg - Wolfgang Sauber (Public domain) via 
-score    7 wp    04_wp.jpg | Argonauta argo Merculiano.jpg - Comingio Merculiano (1845–19
-score    7 wp    06_wp.jpg | Bathypolypus valdiviae.jpg - Ewald Heinrich Rübsaamen (Publi
-score    6 cm    07_cm.jpg | Octopus vulgaris Merculiano.jpg - Comingio Merculiano (1845-
-score    6 cm    08_cm.jpg | Octopus as food at Noryangjin Fisheries Wholesale Market in 
-score    5 ov    09_ov.jpg | Octopus stinkhorn.(Clathrus archeri) - Bernard Spragg (CC PD
-score    5 ov    10_ov.jpg | Octopus Fungus. - Bernard Spragg (CC PDM) via Openverse
-slide 2: kept 4 of 8: [('wp', 7), ('wp', 7), ('wp', 7), ('wp', 7)]
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge gemini-3.6-flash HTTP 503
+judge gemini-3.6-flash HTTP 503
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge ok via gemini-3-flash-preview
+score  7.0 wp    01_wp.jpg | Octopus2.jpg - albert kok (CC BY-SA 3.0) via Wikimedia
+score  6.0 wp    04_wp.jpg | Argonauta argo Merculiano.jpg - Comingio Merculiano (1845–19
+score  6.0 wp    06_wp.jpg | Bathypolypus valdiviae.jpg - Ewald Heinrich Rübsaamen (Publi
+score  6.0 cm    07_cm.jpg | Octopus vulgaris Merculiano.jpg - Comingio Merculiano (1845-
+score  4.0 wp    02_wp.jpg | AMI - Oktopusvase.jpg - Wolfgang Sauber (Public domain) via 
+score  4.0 cm    08_cm.jpg | Octopus as food at Noryangjin Fisheries Wholesale Market in 
+score  3.0 ov    09_ov.jpg | Octopus stinkhorn.(Clathrus archeri) - Bernard Spragg (CC PD
+score  3.0 ov    10_ov.jpg | Octopus Fungus. - Bernard Spragg (CC PDM) via Openverse
+slide 2: kept 4 of 8: [('wp', 7.0), ('wp', 6.0), ('wp', 6.0), ('cm', 6.0)]
 == out/media/media-3/media.log
-wikipedia 'Venus planet': 0
+wikipedia 'Venus (planet)': 4
 commons 'Venus planet': 2
 openverse 'Venus planet': 2
 key#0: valid
@@ -112,11 +102,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-openrouter free image models: []
-openrouter free image models: []
-pollinations HTTP 200
-pollinations HTTP 402
-candidates: 7 -> ['cm', 'nasa', 'ov']
+candidates: 11 -> ['cm', 'nasa', 'ov', 'wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -126,24 +112,27 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-judge gemini-3.8-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.8-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.8-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.7-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.7-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.7-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.6-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.6-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.6-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge unavailable: falling back to source heuristics
-score    7 nasa  06_nasa.jpg | Venus Transit Event - NASA (public domain)
-score    7 nasa  07_nasa.jpg | Venus - Eistla Region - NASA (public domain)
-score    7 nasa  08_nasav.mp4 | NASA's Return to Venus - NASA (public domain)
-score    6 cm    01_cm.jpg | PIA23791-Venus-RealAndEnhancedContrastViews-20200608 (croppe
-score    6 cm    02_cm.jpg | Mercury, Venus and the Moon Align.jpg - ESO/Y. Beletsky (CC 
-score    5 ov    03_ov.jpg | BepiColombo skims past Venus - europeanspaceagency (CC BY-SA
-score    5 ov    05_ov.jpg | Venus, Earth and the Milky Way photographed by NAS - freespa
-slide 3: kept 4 of 7: [('nasa', 7), ('nasa', 7), ('nasa', 7), ('cm', 6)]
+judge gemini-3.8-flash HTTP 503
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge gemini-3.7-flash HTTP 503
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge gemini-3.5-flash HTTP 503
+judge ok via gemini-3-flash-preview
+score  7.0 wp    01_wp.jpg | Venus_from_Mariner_10.jpg - NASA/JPL-Caltech (Public domain)
+score  7.0 cm    05_cm.jpg | PIA23791-Venus-RealAndEnhancedContrastViews-20200608 (croppe
+score  4.0 cm    06_cm.jpg | Mercury, Venus and the Moon Align.jpg - ESO/Y. Beletsky (CC 
+score  4.0 nasa  11_nasa.jpg | Venus - Eistla Region - NASA (public domain)
+score  3.0 wp    02_wp.jpg | Crab Nebula.jpg - NASA, ESA, J. Hester and A. Loll (Arizona 
+score  3.0 wp    03_wp.jpg | Dresden Codex p09.jpg - Unknown authorUnknown author (Public
+score  3.0 wp    04_wp.jpg | Earth-moon.jpg - Apollo 8 crewmember Bill Anders (Public dom
+score  3.0 ov    07_ov.jpg | BepiColombo skims past Venus - europeanspaceagency (CC BY-SA
+score  3.0 ov    09_ov.jpg | Venus, Earth and the Milky Way photographed by NAS - freespa
+score  3.0 nasa  10_nasa.jpg | Venus Transit Event - NASA (public domain)
+score  3.0 nasa  12_nasav.mp4 | NASA's Return to Venus - NASA (public domain)
+slide 3: kept 2 of 11: [('wp', 7.0), ('cm', 7.0)]
 == out/media/media-4/media.log
 wikipedia 'banana': 4
 commons 'banana': 2
@@ -158,10 +147,6 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-openrouter free image models: []
-openrouter free image models: []
-pollinations HTTP 200
-pollinations HTTP 402
 candidates: 8 -> ['cm', 'ov', 'wp']
 key#0: valid
 key#1: INVALID
@@ -172,25 +157,26 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-judge gemini-3.8-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.8-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.8-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.7-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.7-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.7-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.6-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge ok via gemini-3.6-flash
-score  9.0 cm    06_cm.jpg | Cavendish banana from Maracaibo.jpg - Wilfredo Rodríguez (Wi
-score  7.0 cm    07_cm.jpg | Banana-Sitia-Crete.jpg - Petro Stelte (CC BY-SA 4.0) via Wik
-score  3.0 wp    05_wp.jpg | Arapaima on a plate.jpg - Manuelito2021consupadre (CC BY-SA 
-score  2.0 wp    04_wp.jpg | Acta Eruditorum - III musa arabum pala plinii, 1734 – BEIC 1
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge gemini-3.6-flash HTTP 503
+judge gemini-3.6-flash HTTP 503
+judge gemini-3.5-flash HTTP 503
+judge gemini-3.5-flash HTTP 503
+judge ok via gemini-3-flash-preview
+score 10.0 cm    06_cm.jpg | Cavendish banana from Maracaibo.jpg - Wilfredo Rodríguez (Wi
+score  8.0 cm    07_cm.jpg | Banana-Sitia-Crete.jpg - Petro Stelte (CC BY-SA 4.0) via Wik
+score  6.0 wp    05_wp.jpg | Arapaima on a plate.jpg - Manuelito2021consupadre (CC BY-SA 
+score  3.0 wp    04_wp.jpg | Acta Eruditorum - III musa arabum pala plinii, 1734 – BEIC 1
 score  1.0 wp    02_wp.jpg | 14-QWSTION-BANANATEX-STRIPPING-LAUSCHSICHT.jpg - BANANATEX (
 score  0.0 wp    03_wp.jpg | 48-QWSTION-BANANATEX-LOOM-LAUSCHSICHT.jpg - BANANATEX (CC BY
 score  0.0 ov    09_ov.jpg | Marines attached to 23rd Marines rest at front aft - Signal 
 score  0.0 ov    10_ov.jpg | Banana Beach - Axel Bührmann (CC PDM) via Openverse
-slide 4: kept 2 of 8: [('cm', 9.0), ('cm', 7.0)]
+slide 4: kept 3 of 8: [('cm', 10.0), ('cm', 8.0), ('wp', 6.0)]
 == out/media/media-5/media.log
-wikipedia 'qanat Iran': 0
+wikipedia 'Qajar Iran': 4
 commons 'qanat Iran': 2
 openverse 'qanat Iran': 0
 key#0: valid
@@ -203,11 +189,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-openrouter free image models: []
-openrouter free image models: []
-pollinations HTTP 200
-pollinations HTTP 402
-candidates: 2 -> ['cm']
+candidates: 6 -> ['cm', 'wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -217,19 +199,23 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-judge gemini-3.8-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.8-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.8-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=150)
-judge gemini-3.7-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.7-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.6-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.6-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge gemini-3.6-flash HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Sp
-judge unavailable: falling back to source heuristics
-score    6 cm    01_cm.jpg | L’intérieur d’un qanat en iran.jpg - NAEINSUN (CC BY-SA 4.0)
-score    6 cm    02_cm.jpg | Puits de creusement et de maintenance d'un qanat en Iran.jpg
-slide 5: kept 2 of 2: [('cm', 6), ('cm', 6)]
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge gemini-3.6-flash HTTP 503
+judge gemini-3.6-flash HTTP 503
+judge gemini-3.5-flash HTTP 503
+judge gemini-3.5-flash HTTP 503
+judge ok via gemini-3-flash-preview
+score  7.0 cm    08_cm.jpg | Puits de creusement et de maintenance d'un qanat en Iran.jpg
+score  6.0 cm    07_cm.jpg | L’intérieur d’un qanat en iran.jpg - NAEINSUN (CC BY-SA 4.0)
+score  3.0 wp    02_wp.jpg | Battle Between Persians and Russians - State Hermitage Museu
+score  3.0 wp    03_wp.jpg | Brooklyn Museum - Mozaffar al-Din Shah and Attendants Seated
+score  3.0 wp    06_wp.jpg | Golestan Palace Album No. 1417-2.jpg - 
+Unknown photographer
+score  2.0 wp    01_wp.jpg | Map_Iran_1900-en.png - Fabienkhan (CC BY-SA 2.5) via Wikimed
+slide 5: kept 2 of 6: [('cm', 7.0), ('cm', 6.0)]
 == out/media/media-6/media.log
 hook/outro: visuals come from the fact slides
 == out/tts/tts-0/tts.log
@@ -242,7 +228,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 254480 bytes)
+TTS ok (key idx 0, schema 0, 243920 bytes)
 == out/tts/tts-1/tts.log
 key#0: valid
 key#1: INVALID
@@ -253,7 +239,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 363440 bytes)
+TTS ok (key idx 0, schema 0, 366320 bytes)
 == out/tts/tts-2/tts.log
 key#0: valid
 key#1: INVALID
@@ -264,7 +250,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 329840 bytes)
+TTS ok (key idx 0, schema 0, 301040 bytes)
 == out/tts/tts-3/tts.log
 key#0: valid
 key#1: INVALID
@@ -275,7 +261,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 458000 bytes)
+TTS ok (key idx 0, schema 0, 460880 bytes)
 == out/tts/tts-4/tts.log
 key#0: valid
 key#1: INVALID
@@ -286,7 +272,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 257360 bytes)
+TTS ok (key idx 0, schema 0, 255920 bytes)
 == out/tts/tts-5/tts.log
 key#0: valid
 key#1: INVALID
@@ -297,7 +283,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 518000 bytes)
+TTS ok (key idx 0, schema 0, 513680 bytes)
 == out/tts/tts-6/tts.log
 key#0: valid
 key#1: INVALID
@@ -308,4 +294,4 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 204080 bytes)
+TTS ok (key idx 0, schema 0, 217520 bytes)
