@@ -1,9 +1,9 @@
 == out/logs/assemble.log
-total 59.1s, slides [8.4, 7.6, 9.5, 9.8, 9.4, 8.0, 6.4]
-slide 1: 0 AI img, 2 web img, 0 clips
-slide 2: 0 AI img, 5 web img, 1 clips
-slide 3: 0 AI img, 2 web img, 0 clips
-slide 4: 0 AI img, 3 web img, 0 clips
+total 61.8s, slides [6.8, 9.9, 9.4, 12.0, 9.4, 7.6, 6.7]
+slide 1: 0 AI img, 4 web img, 0 clips
+slide 2: 0 AI img, 3 web img, 0 clips
+slide 3: 0 AI img, 4 web img, 0 clips
+slide 4: 0 AI img, 2 web img, 0 clips
 slide 5: 0 AI img, 3 web img, 0 clips
 ffmpeg exit 0
 == out/media/media-0/media.log
@@ -31,9 +31,11 @@ key#7: valid
 key#8: INVALID
 image models: ['gemini-3.1-flash-image', 'gemini-3.1-flash-image-preview', 'gemini-3.1-flash-lite-image', 'gemini-3-pro-image']
 gen gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your p
-wikipedia ok: Cheetah
-wikipedia ok: African cheetah translocation to India
-slide 1 assets: ['b_wp0.jpg', 'b_wp1.jpg', 'credits.txt', 'media.log']
+wikipedia ok: Photinus_pyralis_Firefly_glowing.jpg
+wikipedia ok: Aerial view of Slapton Sands and northern part of Ley - geograph.org.uk - 1434412.jpg
+wikipedia ok: Bufoceratias.jpg
+wikipedia ok: Firefly petunia.jpg
+slide 1 assets: ['b_wp0.jpg', 'b_wp1.jpg', 'b_wp2.jpg', 'b_wp3.jpg', 'credits.txt', 'media.log']
 == out/media/media-2/media.log
 key#0: valid
 key#1: INVALID
@@ -46,13 +48,10 @@ key#7: valid
 key#8: INVALID
 image models: ['gemini-3.1-flash-image', 'gemini-3.1-flash-image-preview', 'gemini-3.1-flash-lite-image', 'gemini-3-pro-image']
 gen gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your p
-wikipedia ok: Titan (moon)
-wikipedia ok: Lakes and rivers of Titan
-wikipedia ok: Dragonfly (Titan space probe)
-nasa image ok
-nasa image ok
-nasa video ok
-slide 2 assets: ['b_nasa0.jpg', 'b_nasa1.jpg', 'b_wp0.jpg', 'b_wp1.jpg', 'b_wp2.jpg', 'c_nasa0.mp4', 'credits.txt', 'media.log']
+wikipedia ok: 2416 Three Phases Gastric Secretion.jpg
+wiki img ok: File:Control-of-stomach-acid-sec.png
+wiki img ok: File:Control-of-stomach-acid-sec-ar.png
+slide 2 assets: ['b_web0.jpg', 'b_web1.jpg', 'b_wp0.jpg', 'credits.txt', 'media.log']
 == out/media/media-3/media.log
 key#0: valid
 key#1: INVALID
@@ -65,9 +64,11 @@ key#7: valid
 key#8: INVALID
 image models: ['gemini-3.1-flash-image', 'gemini-3.1-flash-image-preview', 'gemini-3.1-flash-lite-image', 'gemini-3-pro-image']
 gen gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your p
-wikipedia ok: Wombat
-wikipedia ok: The Wombats
-slide 3 assets: ['b_wp0.jpg', 'b_wp1.jpg', 'credits.txt', 'media.log']
+wikipedia ok: زکریای_رازی_اثر_حسین_بهزاد_(cropped).jpg
+wikipedia ok: Al-RaziInGerardusCremonensis1250.JPG
+wikipedia ok: Al-Razi Window.jpg
+wikipedia ok: Al-Razi book illumination, Torino D.I.14.jpg
+slide 3 assets: ['b_wp0.jpg', 'b_wp1.jpg', 'b_wp2.jpg', 'b_wp3.jpg', 'credits.txt', 'media.log']
 == out/media/media-4/media.log
 key#0: valid
 key#1: INVALID
@@ -80,10 +81,9 @@ key#7: valid
 key#8: INVALID
 image models: ['gemini-3.1-flash-image', 'gemini-3.1-flash-image-preview', 'gemini-3.1-flash-lite-image', 'gemini-3-pro-image']
 gen gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your p
-wikipedia ok: Arbuscular mycorrhiza
-wiki img ok: File:Wakehurst Place, Wood Wide Web by Little Lost Robot (0).jpg
-wiki img ok: File:Wakehurst Place, Wood Wide Web by Little Lost Robot (2).jpg
-slide 4 assets: ['b_web0.jpg', 'b_web1.jpg', 'b_wp0.jpg', 'credits.txt', 'media.log']
+wikipedia ok: Cornea.jpg
+wikipedia ok: Human eye with limbal ring, anterior view.jpg
+slide 4 assets: ['b_wp0.jpg', 'b_wp1.jpg', 'credits.txt', 'media.log']
 == out/media/media-5/media.log
 key#0: valid
 key#1: INVALID
@@ -96,10 +96,10 @@ key#7: valid
 key#8: INVALID
 image models: ['gemini-3.1-flash-image', 'gemini-3.1-flash-image-preview', 'gemini-3.1-flash-lite-image', 'gemini-3-pro-image']
 gen gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your p
-wikipedia ok: Flamingo
-wikipedia ok: FP-5 Flamingo
-wikipedia ok: Flamingo Las Vegas
-slide 5 assets: ['b_wp0.jpg', 'b_wp1.jpg', 'b_wp2.jpg', 'credits.txt', 'media.log']
+wikipedia ok: Microvessel.jpg
+wiki img ok: File:A Blood Vessel fixed and Stain.jpg
+wiki img ok: File:Blood vessel networks in bone.png
+slide 5 assets: ['b_web0.jpg', 'b_web1.jpg', 'b_wp0.jpg', 'credits.txt', 'media.log']
 == out/media/media-6/media.log
 key#0: valid
 key#1: INVALID
@@ -123,7 +123,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 383600 bytes)
+TTS ok (key idx 0, schema 0, 305360 bytes)
 == out/tts/tts-1/tts.log
 key#0: valid
 key#1: INVALID
@@ -134,7 +134,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 344240 bytes)
+TTS ok (key idx 0, schema 0, 454640 bytes)
 == out/tts/tts-2/tts.log
 key#0: valid
 key#1: INVALID
@@ -145,7 +145,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 436880 bytes)
+TTS ok (key idx 0, schema 0, 432560 bytes)
 == out/tts/tts-3/tts.log
 key#0: valid
 key#1: INVALID
@@ -156,7 +156,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 450800 bytes)
+TTS ok (key idx 0, schema 0, 554960 bytes)
 == out/tts/tts-4/tts.log
 key#0: valid
 key#1: INVALID
@@ -167,7 +167,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 428720 bytes)
+TTS ok (key idx 0, schema 0, 432560 bytes)
 == out/tts/tts-5/tts.log
 key#0: valid
 key#1: INVALID
@@ -178,8 +178,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS HTTP 429: {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
-TTS ok (key idx 1, schema 0, 361520 bytes)
+TTS ok (key idx 0, schema 0, 342800 bytes)
 == out/tts/tts-6/tts.log
 key#0: valid
 key#1: INVALID
@@ -190,4 +189,4 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 284240 bytes)
+TTS ok (key idx 0, schema 0, 298640 bytes)
