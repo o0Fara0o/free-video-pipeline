@@ -126,29 +126,35 @@ def lic_check(fname):
     return (bool(re.search(r"CC0|Public domain|PD|CC BY", lic)) and not re.search(r"NC|ND", lic)), f"{fname} - {art} ({lic}) via Wikipedia/Wikimedia Commons"
 
 
-def wikipedia(q, want=3):
-    base = dict(action="query", prop="pageimages", piprop="name|thumbnail", pithumbsize=1600, format="json")
-    pages = []
-    r = S.get("https://en.wikipedia.org/w/api.php", timeout=30, params={**base, "titles": q, "redirects": 1}).json()  # exact article first
-    pages += list(r.get("query", {}).get("pages", {}).values())
-    if len(pages) < 2:
-        r = S.get("https://en.wikipedia.org/w/api.php", timeout=30, params={**base, "generator": "search", "gsrsearch": q, "gsrlimit": 3}).json()
-        pages += sorted(r.get("query", {}).get("pages", {}).values(), key=lambda x: x.get("index", 99))
-    n = 0; seen = set()
-    for pg in pages:
-        th = pg.get("thumbnail"); name = pg.get("pageimage", "")
-        if not th or name in seen or not re.search(r"\.(jpe?g|png)$", name, re.I) or th.get("width", 0) < 700: continue
+def wikipedia(q, want=4):
+    from urllib.parse import quote
+    api = "https://en.wikipedia.org/w/api.php"; n = 0; seen = set()
+    def add(name, url):
+        nonlocal n
+        if name in seen: return
         seen.add(name)
         try:
             ok, cr = lic_check(name)
-            if not ok: continue
-            dl(th["source"], f"{D}/b_wp{n}.jpg", 12); save_credit(cr); n += 1; log(f"wikipedia ok: {pg['title']}")
-        except Exception as e: log(f"wikipedia skip: {e}")
+            if not ok: return
+            dl(url, f"{D}/b_wp{n}.jpg", 12); save_credit(cr); n += 1; log(f"wikipedia ok: {name}")
+        except Exception as e: log(f"wikipedia skip {name}: {e}")
+    r = S.get(api, timeout=30, params=dict(action="query", titles=q, redirects=1, prop="pageimages|images", piprop="name|thumbnail", pithumbsize=1600, imlimit=40, format="json")).json()
+    pg = next(iter(r.get("query", {}).get("pages", {}).values()), {})
+    th = pg.get("thumbnail")
+    if th and re.search(r"\.(jpe?g|png)$", pg.get("pageimage", ""), re.I) and th.get("width", 0) >= 700: add(pg["pageimage"], th["source"])
+    for im in pg.get("images", []):
+        name = im["title"].replace("File:", "")
         if n >= want: break
+        if re.search(r"\.jpe?g$", name, re.I) and not re.search(r"icon|logo|flag|symbol|map|commons|wiki|stub|edit|question|diagram|chart", name, re.I):
+            add(name, f"https://commons.wikimedia.org/wiki/Special:FilePath/{quote(name)}?width=1400")
+    if n == 0 and not pg.get("missing") is None or n == 0:
+        r = S.get(api, timeout=30, params=dict(action="query", generator="search", gsrsearch=q, gsrlimit=1, prop="pageimages", piprop="name|thumbnail", pithumbsize=1600, format="json")).json()
+        for p in r.get("query", {}).get("pages", {}).values():
+            if p.get("thumbnail") and p.get("pageimage"): add(p["pageimage"], p["thumbnail"]["source"])
 
 
 for name, fn in (("ai", lambda: gen_images(2)),
-                 ("wikipedia", lambda: sl["wiki_query"] and wikipedia(sl["wiki_query"], 3)),
+                 ("wikipedia", lambda: sl["wiki_query"] and wikipedia(sl["wiki_query"], 4)),
                  ("wiki-img", lambda: sl["wiki_query"] and len([f for f in os.listdir(D) if f.startswith("b_")]) < 2 and wiki(sl["wiki_query"], "img", 2)),
                  ("nasa-img", lambda: sl["nasa_query"] and nasa(sl["nasa_query"], "image", 2)),
                  ("nasa-vid", lambda: sl["nasa_query"] and nasa(sl["nasa_query"], "video", 1)),
