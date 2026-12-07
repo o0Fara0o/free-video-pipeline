@@ -14,7 +14,7 @@ Slides: #0 hook, #1-#5 one fact each, #6 call-to-action outro. Each slide object
 "speech" (spoken Persian, casual friendly Tehrani colloquial, <=24 words, numbers written as words, fact slides start with the number word),
 "style" (English acting direction e.g. 'Amazed and playful, friendly Tehrani accent, fast pace'),
 "image_prompt" (English, vivid, colorful illustration/photo description of the fact, no text in image),
-"wiki_query" (English 2-4 word search for a real photo on Wikimedia Commons), "nasa_query" (English, only for space facts, else "").
+"wiki_query" (the exact English Wikipedia article title of the subject, e.g. "Antikythera mechanism"; "" for hook and outro slides), "nasa_query" (English, only for space facts, else "").
 Facts MUST be well-established and true (no myths). Include at least one fact connected to Iran or Persian culture.
 Avoid these past topics: {avoid}. Today's date: {datetime.date.today()} (use it to vary the theme)."""
 

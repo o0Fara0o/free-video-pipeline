@@ -31,7 +31,10 @@ def gen_images(n=2):
                     prompt = f"{sl['image_prompt']}{suffix}. Vertical 9:16, vibrant, eye-catching, no text, no letters, no watermark."
                     try: r = gpost(k, m, {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": cfg}, 180)
                     except Exception as e: log(f"gen net error {e}"); continue
-                    if r.status_code != 200: log(f"gen {m} HTTP {r.status_code} {r.text[:140]}".replace("\n", " ")); continue
+                    if r.status_code != 200:
+                        log(f"gen {m} HTTP {r.status_code} {r.text[:100]}".replace("\n", " "))
+                        if r.status_code == 429 and "limit: 0" in r.text: return
+                        continue
                     for p in r.json().get("candidates", [{}])[0].get("content", {}).get("parts", []):
                         d = p.get("inlineData") or p.get("inline_data")
                         if d and d.get("data"):
@@ -102,9 +105,46 @@ def pexels(q, want=2):
         if n >= want: break
 
 
+def hf_image():
+    toks = [t for t in re.split(r"[\n,\s]+", os.getenv("HF_TOKENS", "")) if t]
+    if not toks or not sl.get("image_prompt") or any(f.startswith("a_gen") for f in os.listdir(D)): return
+    prompt = f"{sl['image_prompt']}. Vertical, vibrant, eye-catching, no text."
+    for t in toks[i % len(toks):] + toks[:i % len(toks)]:
+        try:
+            r = requests.post("https://router.huggingface.co/hf-inference/models/black-forest-labs/FLUX.1-schnell", timeout=150,
+                              headers={"Authorization": "Bearer " + t}, json={"inputs": prompt, "parameters": {"width": 768, "height": 1344}})
+        except Exception as e: log(f"hf net error {e}"); continue
+        if r.status_code == 200 and r.headers.get("content-type", "").startswith("image"):
+            open(f"{D}/a_gen_hf.png", "wb").write(r.content); save_credit("AI-generated image (FLUX.1-schnell)"); log("HF image ok"); return
+        log(f"hf HTTP {r.status_code} {r.text[:100]}".replace("\n", " "))
+
+
+def lic_check(fname):
+    r = S.get("https://commons.wikimedia.org/w/api.php", params=dict(action="query", titles="File:" + fname, prop="imageinfo", iiprop="extmetadata", format="json"), timeout=30).json()
+    pg = next(iter(r.get("query", {}).get("pages", {}).values()), {}); md = (pg.get("imageinfo") or [{}])[0].get("extmetadata", {})
+    lic = md.get("LicenseShortName", {}).get("value", ""); art = html.unescape(re.sub(r"<[^>]+>", "", md.get("Artist", {}).get("value", "unknown")))[:60]
+    return (bool(re.search(r"CC0|Public domain|PD|CC BY", lic)) and not re.search(r"NC|ND", lic)), f"{fname} - {art} ({lic}) via Wikipedia/Wikimedia Commons"
+
+
+def wikipedia(q, want=3):
+    r = S.get("https://en.wikipedia.org/w/api.php", timeout=30, params=dict(action="query", generator="search", gsrsearch=q, gsrlimit=5, prop="pageimages",
+              piprop="name|thumbnail", pithumbsize=1600, format="json")).json()
+    n = 0
+    for pg in sorted(r.get("query", {}).get("pages", {}).values(), key=lambda x: x.get("index", 99)):
+        th = pg.get("thumbnail"); name = pg.get("pageimage", "")
+        if not th or not re.search(r"\.(jpe?g|png)$", name, re.I) or th.get("width", 0) < 700: continue
+        try:
+            ok, cr = lic_check(name)
+            if not ok: continue
+            dl(th["source"], f"{D}/b_wp{n}.jpg", 12); save_credit(cr); n += 1; log(f"wikipedia ok: {pg['title']}")
+        except Exception as e: log(f"wikipedia skip: {e}")
+        if n >= want: break
+
+
 for name, fn in (("ai", lambda: gen_images(2)),
-                 ("wiki-img", lambda: sl["wiki_query"] and wiki(sl["wiki_query"], "img", 2)),
-                 ("wiki-vid", lambda: sl["wiki_query"] and wiki(sl["wiki_query"], "video", 1)),
+                 ("hf", hf_image),
+                 ("wikipedia", lambda: sl["wiki_query"] and wikipedia(sl["wiki_query"], 3)),
+                 ("wiki-img", lambda: sl["wiki_query"] and len([f for f in os.listdir(D) if f.startswith("b_")]) < 2 and wiki(sl["wiki_query"], "img", 2)),
                  ("nasa-img", lambda: sl["nasa_query"] and nasa(sl["nasa_query"], "image", 2)),
                  ("nasa-vid", lambda: sl["nasa_query"] and nasa(sl["nasa_query"], "video", 1)),
                  ("pexels", lambda: sl["wiki_query"] and pexels(sl["wiki_query"]))):

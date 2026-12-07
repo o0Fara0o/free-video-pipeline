@@ -50,6 +50,7 @@ jobs:
         env:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          HF_TOKENS: ${{ secrets.HF_TOKENS }}
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "media-${{ matrix.slide }}", path: "out/media/s${{ matrix.slide }}/" }

@@ -174,19 +174,31 @@ def main():
     all_shots = []
     for i in range(N):
         starts.append(t); s = int((t + LEAD) * SR); nar[s:s + len(narr[i])] += narr[i]
-        sh = plan(i, durs[i], load_assets(i)); all_shots.append(sh)
+        A = load_assets(i) if SL[i].get("kind") == "fact" or i not in (0, N - 1) else None
+        if A is None: all_shots.append(None)
+        else: all_shots.append(plan(i, durs[i], A))
+        sh = all_shots[-1] or []
         for q in sh:
             e = whoosh() if q["tr"] in ("push", "flash") else thump()
             if i == 0 and q["k"] == 0: continue
             p = int((t + q["t0"]) * SR); fx[p:p + len(e)] += e[:max(0, n - p)]
         d = ding(); p = int((t + 0.05) * SR); fx[p:p + len(d)] += d[:max(0, n - p)]
         t += durs[i]
+    pool = [q["a"] for i in range(1, N - 1) for q in (all_shots[i] or []) if q["kind"] == "img"]
+    seen = []; [seen.append(x) for x in pool if all(x is not y for y in seen)]
+    for i in (0, N - 1):
+        if all_shots[i] is None:
+            assets = [("img", x) for x in (seen[::2] + seen[1::2])] or [("img", gradient(*SL[i]["c"]))]
+            all_shots[i] = plan(i, durs[i], assets); t0 = starts[i]
+            for q in all_shots[i]:
+                if i == 0 and q["k"] == 0: continue
+                e = whoosh() if q["tr"] in ("push", "flash") else thump(); p = int((t0 + q["t0"]) * SR); fx[p:p + len(e)] += e[:max(0, n - p)]
     env = np.convolve(np.abs(nar), np.ones(int(.12 * SR)) / int(.12 * SR), "same"); duck = 1 - .6 * np.clip(env * 12, 0, 1)
     mix = np.tanh((nar + music(total)[:n] * duck * 1.25 + fx) * 1.1) * .95
     pcm_to_wav((mix * 32767).astype(np.int16).tobytes(), "out/mix.wav")
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", "out/mix.wav",
-           "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2",
+           "-c:v", "libx264", "-preset", "medium", "-crf", "24", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2",
            "-movflags", "+faststart", "-shortest", "out/video.mp4"]
     pr = subprocess.Popen(cmd, stdin=subprocess.PIPE); prev = None; gt = 0.0; thumb = False
     for i in range(N):
