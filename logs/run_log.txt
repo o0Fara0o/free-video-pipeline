@@ -1,0 +1,21 @@
+Model: gemini-3.8-flash-tts | voice: Puck | keys available: 1 | size 1080x1920
+TTS ok: key#0 schema#0 mime=audio/wav bytes=372560
+slide 0: narration 7.60s
+TTS ok: key#0 schema#0 mime=audio/wav bytes=510800
+slide 1: narration 10.48s
+TTS ok: key#0 schema#0 mime=audio/wav bytes=672560
+slide 2: narration 13.85s
+TTS ok: key#0 schema#0 mime=audio/wav bytes=741680
+slide 3: narration 15.29s
+TTS key#0 schema#0 try0: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 3, model
+TTS ok: key#0 schema#0 mime=audio/wav bytes=483920
+slide 4: narration 9.92s
+TTS ok: key#0 schema#0 mime=audio/wav bytes=659600
+slide 5: narration 13.58s
+TTS ok: key#0 schema#0 mime=audio/wav bytes=424880
+slide 6: narration 8.69s
+total duration 88.5s
+ffmpeg exit 0
