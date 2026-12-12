@@ -1,72 +1,24 @@
 == out/logs/assemble.log
-total 74.3s, slides [8.5, 8.8, 11.5, 12.7, 9.1, 15.1, 8.6]
-slide 1: 3 judged assets
+total 70.3s, slides [8.2, 9.9, 11.4, 14.9, 10.5, 7.8, 7.6]
+slide 1: 4 judged assets
 slide 2: 4 judged assets
 slide 3: 4 judged assets
 slide 4: 4 judged assets
-slide 5: 4 judged assets
+slide 5: 3 judged assets
 ffmpeg exit 0
 == out/media/media-0/media.log
 hook/outro: visuals come from the fact slides
 == out/media/media-1/media.log
-wikipedia 'Wombat': 4
-wikipedia 'The Silver Brumby (TV series)': 0
-wikipedia 'Yutu-2': 2
-wikipedia 'Stringybark Creek': 2
-commons 'wombat close up face': 0
-openverse 'wombat close up face': 0
-commons 'cube shaped rocks nature': 1
-openverse 'cube shaped rocks nature': 2
-commons 'wombat walking australian bush': 0
-openverse 'wombat walking australian bush': 0
-key#0: valid
-key#1: INVALID
-key#2: valid
-key#3: valid
-key#4: valid
-key#5: valid
-key#6: valid
-key#7: valid
-key#8: INVALID
-gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 11 -> ['cm', 'ov', 'wp']
-key#0: valid
-key#1: INVALID
-key#2: valid
-key#3: valid
-key#4: valid
-key#5: valid
-key#6: valid
-key#7: valid
-key#8: INVALID
-judge gemini-3.8-flash HTTP 503
-judge gemini-3.8-flash HTTP 503
-judge gemini-3.7-flash HTTP 503
-judge gemini-3.7-flash HTTP 503
-judge ok via gemini-3.6-flash
-score  7.0 wp    01_wp.jpg | Vombatus_ursinus_-Maria_Island_National_Park.jpg - JJ Harris
-score  7.0 wp    05_wp.jpg | Vombatus ursinus -Maria Island National Park.jpg - JJ Harris
-score  6.0 wp    09_wp.jpg | Stringybark_creek.jpg - Peterdownunder (CC BY-SA 3.0) via Wi
-score  4.0 wp    02_wp.jpg | Diprotodon optatum (2).jpg - Creator:Dmitry Bogdanov (CC BY 
-score  4.0 wp    03_wp.jpg | Fatso at Olympic Park.jpg - Saberwyn (CC BY-SA 3.0) via Wiki
-score  4.0 wp    10_wp.jpg | Kelly Tree.jpg - Peterdownunder (CC BY-SA 3.0) via Wikimedia
-score  4.0 cm    11_cm.jpg | Diamonds (Africa) (17798244940).jpg - James St. John (CC BY 
-score  3.0 wp    07_wp.jpg | ChangE-4,_Yutu-2_(cropped).png - CSNA/Siyu Zhang/Kevin M. Gi
-score  3.0 wp    08_wp.jpg | Black hole - Messier 87.jpg - Event Horizon Telescope (CC BY
-score  3.0 ov    12_ov.jpg | Molybdenite vein in quartz monzonite (latest Creta - James S
-score  3.0 ov    13_ov.jpg | Molybdenite vein in quartz monzonite (latest Creta - James S
-slide 1: kept 3 of 11: [('wp', 7.0), ('wp', 7.0), ('wp', 6.0)]
-== out/media/media-2/media.log
 wikipedia 'Platypus': 4
 wikipedia 'Platypus': 2
-wikipedia 'Biofluorescence': 0
 wikipedia 'Platypus': 2
-commons 'platypus swimming underwater': 0
-openverse 'platypus swimming underwater': 0
-commons 'platypus biofluorescence uv light': 0
-openverse 'platypus biofluorescence uv light': 0
-commons 'platypus beak close up': 1
-openverse 'platypus beak close up': 0
+wikipedia 'Platypus': 2
+commons 'platypus underwater swimming': 0
+openverse 'platypus underwater swimming': 0
+commons 'biofluorescent platypus uv light': 0
+openverse 'biofluorescent platypus uv light': 0
+commons 'duck billed platypus close up': 2
+openverse 'duck billed platypus close up': 0
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -77,7 +29,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 9 -> ['cm', 'wp']
+candidates: 12 -> ['cm', 'wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -88,28 +40,32 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 judge gemini-3.8-flash HTTP 503
-judge ok via gemini-3.8-flash
-score  7.0 wp    06_wp.jpg | Duck-billed platypus (Ornithorhynchus anatinus) Scottsdale 4
-score  6.0 wp    01_wp.jpg | Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.j
-score  6.0 wp    05_wp.jpg | Duck-billed platypus (Ornithorhynchus anatinus) Scottsdale.j
-score  6.0 wp    07_wp.jpg | Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.j
-score  1.0 wp    02_wp.jpg | "Nam Sang Woo Safety Matches" platypus matchbox label art - 
-score  1.0 wp    08_wp.jpg | "Nam Sang Woo Safety Matches" platypus matchbox label art - 
-score  0.0 wp    10_wp.jpg | Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.j
-score    0 wp    11_wp.jpg | "Nam Sang Woo Safety Matches" platypus matchbox label art - 
-score    0 cm    12_cm.jpg | Tetrapodoak - kladograma.jpg - Theklan (CC BY-SA 4.0) via Wi
-slide 2: kept 4 of 9: [('wp', 7.0), ('wp', 6.0), ('wp', 6.0), ('wp', 6.0)]
-== out/media/media-3/media.log
-wikipedia 'Yakhchāl': 4
+judge gemini-3.8-flash HTTP 503
+judge ok via gemini-3.7-flash
+score  8.0 wp    06_wp.jpg | Duck-billed platypus (Ornithorhynchus anatinus) Scottsdale 4
+score  7.0 wp    01_wp.jpg | Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.j
+score  7.0 wp    05_wp.jpg | Duck-billed platypus (Ornithorhynchus anatinus) Scottsdale.j
+score  7.0 wp    07_wp.jpg | Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.j
+score  7.0 wp    09_wp.jpg | Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.j
+score  7.0 wp    11_wp.jpg | Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.j
+score  2.0 wp    02_wp.jpg | "Nam Sang Woo Safety Matches" platypus matchbox label art - 
+score  2.0 wp    08_wp.jpg | "Nam Sang Woo Safety Matches" platypus matchbox label art - 
+score  2.0 wp    10_wp.jpg | "Nam Sang Woo Safety Matches" platypus matchbox label art - 
+score  2.0 wp    12_wp.jpg | "Nam Sang Woo Safety Matches" platypus matchbox label art - 
+score  0.0 cm    13_cm.jpg | Eubalaena glacialis (North Atlantic right whale) 9 (31064241
+score  0.0 cm    14_cm.jpg | Eubalaena glacialis (North Atlantic right whale) 10 (3098632
+slide 1: kept 4 of 12: [('wp', 8.0), ('wp', 7.0), ('wp', 7.0), ('wp', 7.0)]
+== out/media/media-2/media.log
+wikipedia 'Yakhchal': 4
 wikipedia 'Yakhchāl': 2
 wikipedia 'Yakhchāl': 2
-wikipedia 'Yakhchāl': 2
-commons 'persian yakhchal exterior desert': 0
-openverse 'persian yakhchal exterior desert': 0
-commons 'inside ancient persian yakhchal': 1
-openverse 'inside ancient persian yakhchal': 0
-commons 'persian desert shadow cooling wall': 2
-openverse 'persian desert shadow cooling wall': 0
+wikipedia 'kerman desert yakhchal mudbrick': 0
+commons 'yakhchal ancient iran dome': 2
+openverse 'yakhchal ancient iran dome': 0
+commons 'yakhchal interior subterranean pit': 0
+openverse 'yakhchal interior subterranean pit': 0
+commons 'kerman desert yakhchal mudbrick': 0
+openverse 'kerman desert yakhchal mudbrick': 0
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -120,7 +76,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 13 -> ['cm', 'wp']
+candidates: 10 -> ['cm', 'wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -130,37 +86,35 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-judge gemini-3.8-flash HTTP 503
-judge ok via gemini-3.8-flash
-score  9.0 cm    12_cm.jpg | Yakh-chal in Yazd province - Iran (cropped).jpg - reibai (CC
-score  9.0 cm    13_cm.jpg | Yakh-chal in Yazd province - Iran.jpg - reibai (CC BY 2.0) v
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge gemini-3.7-flash HTTP 503
+judge ok via gemini-3.7-flash
+score  9.0 cm    10_cm.jpg | Iran desert, yakh-chal (ىخ چال en persan) , goat herd - glac
+score  8.0 wp    01_wp.jpg | Yakhchal.jpg - Zereshk (Public domain) via Wikimedia
 score  8.0 wp    02_wp.jpg | Irnl121-Meybod-Lodówka.jpg - 
 Wojciech Kocot (CC BY-SA 4.0) 
+score  8.0 wp    05_wp.jpg | Yakhchal.jpg - Zereshk (Public domain) via Wikimedia
 score  8.0 wp    06_wp.jpg | Irnl121-Meybod-Lodówka.jpg - 
 Wojciech Kocot (CC BY-SA 4.0) 
+score  8.0 wp    07_wp.jpg | Yakhchal.jpg - Zereshk (Public domain) via Wikimedia
 score  8.0 wp    08_wp.jpg | Irnl121-Meybod-Lodówka.jpg - 
 Wojciech Kocot (CC BY-SA 4.0) 
-score  8.0 wp    10_wp.jpg | Irnl121-Meybod-Lodówka.jpg - 
-Wojciech Kocot (CC BY-SA 4.0) 
-score  7.0 wp    01_wp.jpg | Yakhchal.jpg - Zereshk (Public domain) via Wikimedia
-score  7.0 wp    05_wp.jpg | Yakhchal.jpg - Zereshk (Public domain) via Wikimedia
-score  7.0 wp    07_wp.jpg | Yakhchal.jpg - Zereshk (Public domain) via Wikimedia
-score  7.0 wp    09_wp.jpg | Yakhchal.jpg - Zereshk (Public domain) via Wikimedia
-score  6.0 wp    04_wp.jpg | Yakhchal-kheshti.jpg - Saba2021 (CC BY-SA 4.0) via Wikimedia
-score  5.0 cm    11_cm.jpg | Iran, désert - Yakhchal inside - intérieur d'une glacière - 
+score  8.0 cm    09_cm.jpg | Iran, désert - Yakhchal inside - intérieur d'une glacière - 
+score  4.0 wp    04_wp.jpg | Yakhchal-kheshti.jpg - Saba2021 (CC BY-SA 4.0) via Wikimedia
 score  1.0 wp    03_wp.jpg | Perspolis.jpg - Luis Argerich (CC BY 2.0) via Wikimedia
-slide 3: kept 4 of 13: [('cm', 9.0), ('cm', 9.0), ('wp', 8.0), ('wp', 8.0)]
-== out/media/media-4/media.log
-wikipedia 'Glass frog': 4
-wikipedia 'Glass frog': 2
-wikipedia 'Glass frog': 2
-wikipedia 'Velcro': 2
-commons 'glass frog underside transparent': 0
-openverse 'glass frog underside transparent': 1
-commons 'glass frog on green leaf': 0
-openverse 'glass frog on green leaf': 0
-commons 'glass frog golden eyes macro': 0
-openverse 'glass frog golden eyes macro': 0
+slide 2: kept 4 of 10: [('cm', 9.0), ('wp', 8.0), ('wp', 8.0), ('wp', 8.0)]
+== out/media/media-3/media.log
+wikipedia 'Titan (moon)': 4
+wikipedia 'Titan (moon)': 2
+wikipedia 'Cassini–Huygens': 2
+wikipedia 'Rings of Saturn': 2
+commons 'titan moon saturn surface': 2
+openverse 'titan moon saturn surface': 2
+commons 'titan atmosphere cassini spacecraft': 2
+openverse 'titan atmosphere cassini spacecraft': 2
+commons 'saturn rings seen from titan': 2
+openverse 'saturn rings seen from titan': 0
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -171,7 +125,58 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 11 -> ['ov', 'wp']
+candidates: 22 -> ['cm', 'nasa', 'ov', 'wp']
+key#0: valid
+key#1: INVALID
+key#2: valid
+key#3: valid
+key#4: valid
+key#5: valid
+key#6: valid
+key#7: valid
+key#8: INVALID
+judge ok via gemini-3.8-flash
+score  8.0 cm    13_cm.jpg | Titan globe.jpg - NASA/JPL/Space Science Institute (Public d
+score  8.0 cm    17_cm.jpg | Titan globe.jpg - NASA/JPL/Space Science Institute (Public d
+score  7.0 wp    01_wp.jpg | Titan_in_true_color_by_Kevin_M._Gill.jpg - NASA/JPL-Caltech/
+score  7.0 wp    06_wp.jpg | Titan_in_true_color_by_Kevin_M._Gill.jpg - NASA/JPL-Caltech/
+score  7.0 wp    09_wp.jpg | Cassini_Saturn_Orbit_Insertion.jpg - NASA/JPL (Public domain
+score  4.0 wp    10_wp.jpg | 8423 20181 1saturn2016.jpg - Credit: NASA/JPL-Caltech/SSI (P
+score  4.0 wp    11_wp.jpg | PIA17172_Saturn_eclipse_mosaic_bright_crop.jpg - NASA / JPL-
+score  4.0 wp    12_wp.jpg | Cassini Division.jpg - NASA/JPL/Space Science Institute (Pub
+score  3.0 cm    19_cm.jpg | Titan Atmosphere Composite (titan-atmosphere-composite).jpg 
+score  2.0 cm    14_cm.jpg | Huygens probe model.jpg - David Monniaux (CC BY-SA 3.0) via 
+score  2.0 ov    15_ov.jpg | Titan (NIRCam) - James Webb Space Telescope (CC BY) via Open
+score  2.0 ov    20_ov.jpg | Titan (NIRCam) - James Webb Space Telescope (CC BY) via Open
+score  1.0 wp    03_wp.jpg | Caspar Netscher - Christiaan Huygens, the astronomer, 1671.j
+score  1.0 wp    08_wp.jpg | Caspar Netscher - Christiaan Huygens, the astronomer, 1671.j
+score  1.0 ov    16_ov.jpg | Titan (NIRCam, annotated) - James Webb Space Telescope (CC B
+score  1.0 ov    21_ov.jpg | Titan (NIRCam, annotated) - James Webb Space Telescope (CC B
+score  0.0 wp    04_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
+score  0.0 wp    05_wp.jpg | Crab Nebula.jpg - NASA, ESA, J. Hester and A. Loll (Arizona 
+slide 3: kept 4 of 18: [('cm', 8.0), ('cm', 8.0), ('wp', 7.0), ('wp', 7.0)]
+== out/media/media-4/media.log
+wikipedia 'Saguaro': 4
+wikipedia 'Saguaro': 2
+wikipedia 'Saguaro': 2
+wikipedia 'Cactus': 2
+commons 'giant saguaro cactus sonoran desert': 2
+openverse 'giant saguaro cactus sonoran desert': 0
+commons 'saguaro cactus blossom flower': 2
+openverse 'saguaro cactus blossom flower': 0
+commons 'saguaro ribbed stem water store': 0
+openverse 'saguaro ribbed stem water store': 0
+key#0: valid
+key#1: INVALID
+key#2: valid
+key#3: valid
+key#4: valid
+key#5: valid
+key#6: valid
+key#7: valid
+key#8: INVALID
+gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
+candidates: 14 -> ['cm', 'wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -182,30 +187,36 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 judge gemini-3.8-flash HTTP 503
-judge ok via gemini-3.8-flash
-score 10.0 ov    19_ov.jpg | Glass frog by Geoff Gallice from Gainesville, FL,  - USFWS H
-score  7.0 wp    04_wp.jpg | Glass frog CR.jpg - JurriaanH (CC BY-SA 3.0) via Wikimedia
-score  7.0 wp    10_wp.jpg | Glass frog CR.jpg - JurriaanH (CC BY-SA 3.0) via Wikimedia
-score  7.0 wp    14_wp.jpg | Glass frog CR.jpg - JurriaanH (CC BY-SA 3.0) via Wikimedia
-score  6.0 wp    05_wp.jpg | Glass frogs.jpg - Sanjay Acharya (CC BY-SA 4.0) via Wikimedi
-score  4.0 wp    03_wp.jpg | Glass frog2.jpg - The original uploader was Froggydarb at En
-score  4.0 wp    09_wp.jpg | Glass frog2.jpg - The original uploader was Froggydarb at En
-score  4.0 wp    13_wp.jpg | Glass frog2.jpg - The original uploader was Froggydarb at En
-score  1.0 wp    06_wp.jpg | Variegated golden frog (Mantella baroni) Ranomafana.jpg - Ch
-score  0.0 wp    15_wp.jpg | Velcro_Hooks.jpg - Alexander Klink (CC BY 3.0) via Wikimedia
-score  0.0 wp    18_wp.jpg | Bur Macro BlackBg.jpg - Zephyris (CC BY-SA 3.0) via Wikimedi
-slide 4: kept 4 of 11: [('ov', 10.0), ('wp', 7.0), ('wp', 7.0), ('wp', 7.0)]
+judge gemini-3.8-flash HTTP 503
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge gemini-3.7-flash HTTP 503
+judge ok via gemini-3.6-flash
+score  7.0 wp    01_wp.jpg | Carnegiea_gigantea_in_Saguaro_National_Park_near_Tucson,_Ari
+score  7.0 wp    05_wp.jpg | Carnegiea gigantea in Saguaro National Park near Tucson, Ari
+score  7.0 wp    06_wp.jpg | Carnegiea_gigantea_in_Saguaro_National_Park_near_Tucson,_Ari
+score  7.0 wp    08_wp.jpg | Carnegiea_gigantea_in_Saguaro_National_Park_near_Tucson,_Ari
+score  6.0 wp    04_wp.jpg | Carnegiea gigantea (Saguaro cactus) blossoms.jpg - Ken Bosma
+score  6.0 cm    14_cm.jpg | Carnegiea gigantea (Saguaro cactus) blossoms.jpg - Ken Bosma
+score  5.0 cm    12_cm.jpg | Superstition Mountains.jpg - lydia_pirate (CC BY-SA 4.0) via
+score  4.0 wp    11_wp.jpg | Ariocarpus kotschoubeyanus flor cropped.jpg - Ariocarpus_kot
+score  4.0 cm    15_cm.jpg | Saguaro Flowers (50619129891).jpg - SaguaroNPS (Public domai
+score  3.0 wp    02_wp.jpg | A large cactus (Carnegiea gigantea) at Saguaro National Park
+score  3.0 wp    07_wp.jpg | A large cactus (Carnegiea gigantea) at Saguaro National Park
+score  3.0 wp    09_wp.jpg | A large cactus (Carnegiea gigantea) at Saguaro National Park
+score  3.0 wp    10_wp.jpg | Various_Cactaceae.jpg - G. Mütrel, Leipzig ; Berlin ; Wien :
+score  3.0 cm    13_cm.jpg | -mypubliclandsroadtrip 2016- Something Different, Ironwood F
+slide 4: kept 4 of 14: [('wp', 7.0), ('wp', 7.0), ('wp', 7.0), ('wp', 7.0)]
 == out/media/media-5/media.log
-wikipedia 'Io (moon)': 4
-wikipedia 'Io (moon)': 2
-wikipedia 'Io (moon)': 2
-wikipedia 'Exploration of Jupiter': 2
-commons 'jupiter moon io eruption': 2
-openverse 'jupiter moon io eruption': 0
-commons 'io surface sulfur volcanoes': 2
-openverse 'io surface sulfur volcanoes': 0
-commons 'jupiter and io planet space': 2
-openverse 'jupiter and io planet space': 2
+wikipedia 'Hummingbird': 4
+wikipedia 'Hummingbird': 2
+wikipedia 'Bird': 2
+wikipedia 'Hummingbird': 2
+commons 'hummingbird hovering flower nectar': 2
+openverse 'hummingbird hovering flower nectar': 2
+commons 'ruby throated hummingbird wings blur': 0
+openverse 'ruby throated hummingbird wings blur': 0
+commons 'hummingbird flying backward slow motion': 0
+openverse 'hummingbird flying backward slow motion': 0
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -216,7 +227,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 20 -> ['cm', 'nasa', 'ov', 'wp']
+candidates: 14 -> ['cm', 'ov', 'wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -226,26 +237,30 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-judge ok via gemini-3.8-flash
-score  9.0 cm    14_cm.jpg | Jupiter&Io.jpg - NASA/Johns Hopkins University Applied Physi
-score  8.0 cm    19_cm.jpg | Io highest resolution true color.jpg - NASA / JPL / Universi
-score  7.0 wp    01_wp.jpg | Io_highest_resolution_natural_color.png - NASA (Public domai
-score  7.0 wp    06_wp.jpg | Io_highest_resolution_natural_color.png - NASA (Public domai
-score  7.0 wp    09_wp.jpg | Io_highest_resolution_natural_color.png - NASA (Public domai
-score  7.0 ov    26_ov.jpg | Io - Forsetius (CC BY) via Openverse
-score  5.0 cm    23_cm.jpg | Jupiter and Io as seen by Voyager 1.jpg - Don Davis (Public 
-score  4.0 cm    24_cm.jpg | Impossible Portrait- Jupiter and Io (Cassini), Earth (Rosett
-score  4.0 ov    25_ov.jpg | Io and Jupiter - Forsetius (CC BY) via Openverse
-score  3.0 wp    03_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
-score  3.0 wp    08_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
-score  3.0 wp    11_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
-score  3.0 wp    13_wp.jpg | PIA21641-Jupiter-SouthernStorms-JunoCam-cropped.jpg - NASA/J
-score  3.0 cm    20_cm.jpg | Io Sulfur plumes.jpg - unknown (Public domain) via Wikimedia
-score  1.0 wp    04_wp.jpg | Crab Nebula.jpg - NASA, ESA, J. Hester and A. Loll (Arizona 
-score  1.0 wp    12_wp.jpg | Crab Nebula.jpg - NASA, ESA, J. Hester and A. Loll (Arizona 
-score  1.0 cm    15_cm.jpg | Erupting Volcano on Jupiter's Moon Io.jpg - NASA Hubble (CC 
-score  0.0 wp    05_wp.jpg | Earth-moon.jpg - Apollo 8 crewmember Bill Anders (Public dom
-slide 5: kept 4 of 18: [('cm', 9.0), ('cm', 8.0), ('wp', 7.0), ('wp', 7.0)]
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge gemini-3.6-flash HTTP 503
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge gemini-3.5-flash HTTP 503
+judge ok via gemini-3.5-flash
+score  7.0 cm    12_cm.jpg | Ruby-Throated hummingbird on red flower.jpg - Jack Nevitt (C
+score  5.0 wp    03_wp.jpg | Archilochus colubris (Male).jpg - Joe Schneid, Louisville, K
+score  5.0 wp    04_wp.jpg | Bee hummingbird (Mellisuga helenae) adult male non-breeding.
+score  3.0 wp    02_wp.jpg | Allen's Hummingbird Nest (8563916462).jpg - Mike's Birds fro
+score  3.0 wp    06_wp.jpg | Allen's Hummingbird Nest (8563916462).jpg - Mike's Birds fro
+score  3.0 wp    07_wp.jpg | Kleiber_Flug.jpg - C. Robiller / naturlichter.de (Hyla merid
+score  3.0 wp    10_wp.jpg | Allen's Hummingbird Nest (8563916462).jpg - Mike's Birds fro
+score  3.0 cm    11_cm.jpg | Macroglossum stellatarum-hovering nectaring.jpg - peterwchen
+score  3.0 ov    13_ov.jpg | Snowberry Clearwing Hummingbird Moth - Me in ME (CC BY) via 
+score  3.0 ov    14_ov.jpg | Hummingbird Clearwing Moth - Me in ME (CC BY) via Openverse
+score  2.0 wp    01_wp.jpg | Trinidad_and_Tobago_hummingbirds_composite.jpg - Charles J. 
+score  2.0 wp    05_wp.jpg | Trinidad_and_Tobago_hummingbirds_composite.jpg - Charles J. 
+score  2.0 wp    08_wp.jpg | 17.6-24-1974-Cuerda-seca-flisepanel.jpg - 
+Unknown authorUnk
+score  2.0 wp    09_wp.jpg | Trinidad_and_Tobago_hummingbirds_composite.jpg - Charles J. 
+slide 5: kept 3 of 14: [('cm', 7.0), ('wp', 5.0), ('wp', 5.0)]
 == out/media/media-6/media.log
 hook/outro: visuals come from the fact slides
 == out/tts/tts-0/tts.log
@@ -258,7 +273,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 389360 bytes)
+TTS ok (key idx 0, schema 0, 371120 bytes)
 == out/tts/tts-1/tts.log
 key#0: valid
 key#1: INVALID
@@ -269,7 +284,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 399920 bytes)
+TTS ok (key idx 0, schema 0, 452240 bytes)
 == out/tts/tts-2/tts.log
 key#0: valid
 key#1: INVALID
@@ -280,7 +295,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 532880 bytes)
+TTS ok (key idx 0, schema 0, 528560 bytes)
 == out/tts/tts-3/tts.log
 key#0: valid
 key#1: INVALID
@@ -291,7 +306,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 588560 bytes)
+TTS ok (key idx 0, schema 0, 695120 bytes)
 == out/tts/tts-4/tts.log
 key#0: valid
 key#1: INVALID
@@ -302,7 +317,8 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 413840 bytes)
+TTS HTTP 503: {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later
+TTS ok (key idx 1, schema 0, 482960 bytes)
 == out/tts/tts-5/tts.log
 key#0: valid
 key#1: INVALID
@@ -313,7 +329,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 705200 bytes)
+TTS ok (key idx 0, schema 0, 354320 bytes)
 == out/tts/tts-6/tts.log
 key#0: valid
 key#1: INVALID
@@ -324,4 +340,4 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 391760 bytes)
+TTS ok (key idx 0, schema 0, 344720 bytes)
