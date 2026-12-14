@@ -1,24 +1,24 @@
 == out/logs/assemble.log
-total 62.3s, slides [7.3, 9.3, 9.1, 11.5, 7.3, 11.0, 6.8]
+total 64.6s, slides [5.6, 9.8, 10.5, 10.8, 9.8, 11.4, 6.6]
 slide 1: 4 judged assets
 slide 2: 4 judged assets
 slide 3: 4 judged assets
 slide 4: 4 judged assets
-slide 5: 4 judged assets
+slide 5: 2 judged assets
 ffmpeg exit 0
 == out/media/media-0/media.log
 hook/outro: visuals come from the fact slides
 == out/media/media-1/media.log
-wikipedia 'Mantis shrimp': 4
-wikipedia 'Alpheidae': 2
-wikipedia 'Odontodactylus scyllarus': 2
-wikipedia 'Coral reef fish': 2
-commons 'peacock mantis shrimp underwater': 2
-openverse 'peacock mantis shrimp underwater': 1
-commons 'mantis shrimp punching club': 1
-openverse 'mantis shrimp punching club': 0
-commons 'coral reef marine life': 2
-openverse 'coral reef marine life': 2
+wikipedia 'Wombat': 4
+wikipedia 'Cute High Earth Defense Club Love!': 0
+wikipedia 'Yutu-2': 2
+wikipedia 'Wombat': 2
+commons 'wombat close up cute': 0
+openverse 'wombat close up cute': 0
+commons 'cube shaped rocks nature': 1
+openverse 'cube shaped rocks nature': 2
+commons 'wombat in the wild': 2
+openverse 'wombat in the wild': 1
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -29,7 +29,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 18 -> ['cm', 'ov', 'wp']
+candidates: 14 -> ['cm', 'ov', 'wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -39,37 +39,34 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
+judge gemini-3.8-flash HTTP 503
 judge ok via gemini-3.8-flash
-score  9.0 wp    06_wp.jpg | Alpheus distinguendus.jpg - OpenCage (CC BY-SA 2.5) via Wiki
-score  9.0 cm    12_cm.jpg | Camarón mantis (Odontodactylus scyllarus), Anilao, Filipinas
-score  8.0 wp    04_wp.jpg | Careful now... (29866247452).jpg - Christian Gloor from Waka
-score  8.0 cm    13_cm.jpg | Mantis-Shrimp-Eyes.jpg - Daniel Sasse (CC BY 4.0) via Wikime
-score  7.0 wp    01_wp.jpg | OdontodactylusScyllarus2.jpg - Roy L. Caldwell, Department o
-score  7.0 wp    07_wp.jpg | Odontodactylus_scyllarus_Réunion.jpg - Cédric Péneau (CC BY-
-score  7.0 wp    11_wp.jpg | Amblyglyphidodon indicus.JPG - Photo2222 (CC BY-SA 3.0) via 
-score  7.0 ov    14_ov.jpg | 2024 siladen peacock mantis shrimpdetails - q.phia (CC BY) v
-score  6.0 wp    08_wp.jpg | Camarón mantis (Odontodactylus scyllarus), Anilao, Filipinas
-score  6.0 cm    17_cm.jpg | A FEW OF THE MANY SPECIES OF CORAL AND MARINE LIFE AT JOHN P
-score  4.0 wp    02_wp.jpg | Austrosquilla osculans 61399682.jpg - Christopher Mark (CC B
-score  4.0 wp    09_wp.jpg | Underwater_World.jpg - Fascinating Universe (CC BY-SA 3.0) v
-score  3.0 wp    05_wp.jpg | Alpheus_distinguendus.jpg - OpenCage (CC BY-SA 2.5) via Wiki
-score  3.0 cm    16_cm.jpg | Coral reef aquarium.jpg - Mantragayatri (CC BY-SA 4.0) via W
-score  2.0 cm    15_cm.jpg | Camarón mantis (Odontodactylus scyllarus), Anilao, Filipinas
-score  0.0 wp    03_wp.jpg | Banhkhotomtit.JPG - unknown (CC0) via Wikimedia
-score  0.0 ov    18_ov.jpg | Cyphoma gibbosum (flamingo tongue snail) (San Salv - James S
-score    0 ov    19_ov.jpg | Marine biologist Sylvia Earle - jurvetson (CC BY) via Openve
-slide 1: kept 4 of 18: [('wp', 9.0), ('cm', 9.0), ('wp', 8.0), ('cm', 8.0)]
+score  8.0 wp    01_wp.jpg | Vombatus_ursinus_-Maria_Island_National_Park.jpg - JJ Harris
+score  8.0 wp    05_wp.jpg | Vombatus ursinus -Maria Island National Park.jpg - JJ Harris
+score  8.0 wp    08_wp.jpg | Vombatus_ursinus_-Maria_Island_National_Park.jpg - JJ Harris
+score  8.0 cm    14_cm.jpg | Wombat in Wilson Prom.jpg - Stitch0718 (CC BY-SA 4.0) via Wi
+score  7.0 cm    13_cm.jpg | A Wombat At WILD LIFE Sydney.jpg - slgckgc (CC BY 2.0) via W
+score  6.0 ov    15_ov.jpg | Wild Life Sydney, Australia - pelican (CC BY-SA) via Openver
+score  4.0 wp    03_wp.jpg | Fatso at Olympic Park.jpg - Saberwyn (CC BY-SA 3.0) via Wiki
+score  2.0 cm    10_cm.jpg | Diamonds (Africa) (17798244940).jpg - James St. John (CC BY 
+score  1.0 wp    02_wp.jpg | Diprotodon optatum (2).jpg - Creator:Dmitry Bogdanov (CC BY 
+score  1.0 wp    09_wp.jpg | Diprotodon optatum (2).jpg - Creator:Dmitry Bogdanov (CC BY 
+score  1.0 ov    11_ov.jpg | Molybdenite vein in quartz monzonite (latest Creta - James S
+score  1.0 ov    12_ov.jpg | Molybdenite vein in quartz monzonite (latest Creta - James S
+score  0.0 wp    06_wp.jpg | ChangE-4,_Yutu-2_(cropped).png - CSNA/Siyu Zhang/Kevin M. Gi
+score  0.0 wp    07_wp.jpg | Black hole - Messier 87.jpg - Event Horizon Telescope (CC BY
+slide 1: kept 4 of 14: [('wp', 8.0), ('wp', 8.0), ('wp', 8.0), ('cm', 8.0)]
 == out/media/media-2/media.log
-wikipedia 'Io (moon)': 4
-wikipedia 'Io (moon)': 2
-wikipedia 'Pele (volcano)': 2
-wikipedia 'Io (moon)': 2
-commons 'Jupiter moon Io volcanic': 2
-openverse 'Jupiter moon Io volcanic': 2
-commons 'volcano eruption on Io': 2
-openverse 'volcano eruption on Io': 0
-commons 'Io orbiting giant Jupiter': 2
-openverse 'Io orbiting giant Jupiter': 0
+wikipedia 'Titan (moon)': 4
+wikipedia 'Titan (moon)': 2
+wikipedia 'Rings of Saturn': 2
+wikipedia 'Climate of Titan': 0
+commons 'titan moon methane lake': 2
+openverse 'titan moon methane lake': 2
+commons 'saturn rings from titan': 2
+openverse 'saturn rings from titan': 2
+commons 'methane rain alien world': 0
+openverse 'methane rain alien world': 0
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -90,38 +87,37 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
 judge ok via gemini-3.8-flash
-score  9.0 cm    23_cm.jpg | Volcano Erupts on Io (Galileo) (2020-38-4721-Image).png - IM
-score  8.0 wp    11_wp.jpg | Io highest resolution true color.jpg - NASA / JPL / Universi
-score  8.0 cm    16_cm.jpg | Io highest resolution true color.jpg - NASA / JPL / Universi
-score  7.0 wp    01_wp.jpg | Io_highest_resolution_natural_color.png - NASA (Public domai
-score  7.0 wp    06_wp.jpg | Io_highest_resolution_natural_color.png - NASA (Public domai
-score  7.0 wp    13_wp.jpg | Io_highest_resolution_natural_color.png - NASA (Public domai
-score  6.0 cm    28_cm.jpg | PIA02860 Io in Front of Jupiter.jpg - NASA/JPL/University of
-score  6.0 cm    29_cm.jpg | Jupiter, Io, Ganymede's Shadow (25952236958).png - geckzilla
-score  5.0 cm    17_cm.jpg | Loki Patera Color Voyager.jpg - NASA/JPL/USGS (Public domain
-score  4.0 wp    03_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
-score  4.0 wp    08_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
-score  4.0 wp    15_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
-score  2.0 wp    12_wp.jpg | Pele Io I32.jpg - NASA/JPL/University of Arizona (Public dom
-score  2.0 cm    24_cm.jpg | Erupting Volcano on Jupiter's Moon Io.jpg - NASA Hubble (CC 
-score  1.0 wp    04_wp.jpg | Crab Nebula.jpg - NASA, ESA, J. Hester and A. Loll (Arizona 
-score  1.0 wp    05_wp.jpg | Earth-moon.jpg - Apollo 8 crewmember Bill Anders (Public dom
-score  1.0 ov    21_ov.jpg | Moon - 24/9/2026 - dixe7 (CC PDM) via Openverse
-score  1.0 ov    22_ov.jpg | Moon - 24/9/2026 - dixe7 (CC PDM) via Openverse
-slide 2: kept 4 of 18: [('cm', 9.0), ('wp', 8.0), ('cm', 8.0), ('wp', 7.0)]
+score  8.0 cm    14_cm.jpg | Floating Ice on Titan Lakes?.jpg - NASA/JPL-Caltech/USGS (Pu
+score  8.0 nasa  22_nasa.jpg | Titan's Rimmed Lakes (Artist's Concept) - NASA (public domai
+score  7.0 cm    13_cm.jpg | A Pathway to Protocells on Titan – Animations (SVS20411 - 4-
+score  7.0 nasa  21_nasa.jpg | Northern Summer on Titan - NASA (public domain)
+score  6.0 cm    18_cm.jpg | Titan in front of the ring and Saturn.jpg - Produced By: Cas
+score  5.0 wp    01_wp.jpg | Titan_in_true_color_by_Kevin_M._Gill.jpg - NASA/JPL-Caltech/
+score  5.0 wp    06_wp.jpg | Titan_in_true_color_by_Kevin_M._Gill.jpg - NASA/JPL-Caltech/
+score  4.0 wp    09_wp.jpg | PIA17172_Saturn_eclipse_mosaic_bright_crop.jpg - NASA / JPL-
+score  3.0 wp    10_wp.jpg | Cassini Division.jpg - NASA/JPL/Space Science Institute (Pub
+score  3.0 cm    17_cm.jpg | Saturn during Equinox.jpg - NASA / JPL / Space Science Insti
+score  2.0 ov    15_ov.jpg | Titan (NIRCam) - James Webb Space Telescope (CC BY) via Open
+score  1.0 wp    03_wp.jpg | Caspar Netscher - Christiaan Huygens, the astronomer, 1671.j
+score  1.0 wp    04_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
+score  1.0 wp    08_wp.jpg | Caspar Netscher - Christiaan Huygens, the astronomer, 1671.j
+score  1.0 ov    16_ov.jpg | Titan (NIRCam, annotated) - James Webb Space Telescope (CC B
+score  1.0 ov    20_ov.jpg | Saturn_080121_Annotated_old - horizon_productions_sfl (CC PD
+score  0.0 wp    05_wp.jpg | Crab Nebula.jpg - NASA, ESA, J. Hester and A. Loll (Arizona 
+score  0.0 ov    19_ov.jpg | Saturn_072521 - horizon_productions_sfl (CC PDM) via Openver
+slide 2: kept 4 of 18: [('cm', 8.0), ('nasa', 8.0), ('cm', 7.0), ('nasa', 7.0)]
 == out/media/media-3/media.log
 wikipedia 'Badab-e Surt': 3
 wikipedia 'Badab-e Surt': 2
-wikipedia 'Badab-e Surt': 2
-wikipedia 'Kelardasht': 2
-commons 'Badab-e Surt Iran terraces': 2
-openverse 'Badab-e Surt Iran terraces': 0
-commons 'mineral spring Badab Surt': 2
-openverse 'mineral spring Badab Surt': 0
-commons 'Badab Surt Mazandaran landscape': 2
-openverse 'Badab Surt Mazandaran landscape': 0
+wikipedia 'Mineral spring': 2
+wikipedia 'Purgatorio': 2
+commons 'badab e surt iran': 2
+openverse 'badab e surt iran': 0
+commons 'mineral spring travertine pools': 2
+openverse 'mineral spring travertine pools': 2
+commons 'orange stepped terraces nature': 0
+openverse 'orange stepped terraces nature': 0
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -132,7 +128,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 15 -> ['cm', 'wp']
+candidates: 15 -> ['cm', 'ov', 'wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -142,35 +138,34 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
 judge ok via gemini-3.8-flash
 score 10.0 wp    01_wp.jpg | Badab-e_Surt_Samaee.jpg - Samaee (CC BY 3.0) via Wikimedia
 score 10.0 wp    03_wp.jpg | Badab-e Surt Samaee.jpg - Samaee (CC BY 3.0) via Wikimedia
 score 10.0 wp    05_wp.jpg | Badab-e_Surt_Samaee.jpg - Samaee (CC BY 3.0) via Wikimedia
 score 10.0 wp    07_wp.jpg | Badab-e Surt Samaee.jpg - Samaee (CC BY 3.0) via Wikimedia
-score 10.0 wp    08_wp.jpg | Badab-e_Surt_Samaee.jpg - Samaee (CC BY 3.0) via Wikimedia
-score 10.0 wp    10_wp.jpg | Badab-e Surt Samaee.jpg - Samaee (CC BY 3.0) via Wikimedia
-score 10.0 cm    15_cm.jpg | Badab e Surt, Mazanderan.jpg - Samaee (CC BY 3.0) via Wikime
-score  6.0 cm    18_cm.jpg | Badab Sort springs - panoramio (2).jpg - Alireza Javaheri (C
-score  6.0 cm    21_cm.jpg | Badab Surt Najafi2.jpg - Hamid Najafi (CC BY 2.0) via Wikime
-score  5.0 cm    16_cm.jpg | BADABESORT.jpg - Meisam.sh57 (CC BY-SA 4.0) via Wikimedia
-score  4.0 wp    04_wp.jpg | Badab Surt Najafi1.jpg - Hamid Najafi (CC BY 2.0) via Wikime
-score  4.0 cm    20_cm.jpg | Badab Surt Najafi1.jpg - Hamid Najafi (CC BY 2.0) via Wikime
-score  2.0 cm    19_cm.jpg | Siamak sabet badab sort1.jpg - Siamaksabet (CC BY-SA 3.0) vi
-score  1.0 wp    12_wp.jpg | Kelardasht r.jpg - ظهیری (CC BY-SA 3.0) via Wikimedia
-score  0.0 wp    13_wp.jpg | Kelardasht r2.jpg - ظهیری (CC BY-SA 3.0) via Wikimedia
+score 10.0 cm    14_cm.jpg | Badab-e Surt Samaee.jpg - Samaee (CC BY 3.0) via Wikimedia
+score  9.0 cm    13_cm.jpg | Badab e Surt, Mazanderan.jpg - Samaee (CC BY 3.0) via Wikime
+score  7.0 wp    09_wp.jpg | Badab Surt Najafi2.jpg - Hamid Najafi (CC BY 2.0) via Wikime
+score  6.0 wp    04_wp.jpg | Badab Surt Najafi1.jpg - Hamid Najafi (CC BY 2.0) via Wikime
+score  4.0 cm    15_cm.jpg | Yellowstone N.P.,Travertine Terraces, Mammouth Hot Springs 9
+score  2.0 cm    16_cm.jpg | Yellowstone N.P., Mammouth Hot Springs 9-2011 (6911251633).j
+score  2.0 ov    17_ov.jpg | Rimstone (Crystal Onyx Cave, near Cave City, Kentu - James S
+score  2.0 ov    18_ov.jpg | Rimstone (Crystal Onyx Cave, near Cave City, Kentu - James S
+score  0.0 wp    08_wp.jpg | Wenceslas_Hollar_-_The_mineral_spring_(State_4).jpg - Wences
+score  0.0 wp    10_wp.jpg | Firenze,_commedia_di_dante,_codice_miniato_da_Simone_Camaldo
+score  0.0 wp    11_wp.jpg | 046CupolaSPietro.jpg - MarkusMark (CC BY-SA 3.0) via Wikimed
 slide 3: kept 4 of 15: [('wp', 10.0), ('wp', 10.0), ('wp', 10.0), ('wp', 10.0)]
 == out/media/media-4/media.log
-wikipedia 'Rafflesia arnoldii': 4
-wikipedia 'Rafflesia': 2
-wikipedia 'Amazon Spheres': 2
-wikipedia 'Rafflesia petal texture macro': 0
-commons 'Rafflesia arnoldii flower blooming': 2
-openverse 'Rafflesia arnoldii flower blooming': 0
-commons 'giant corpse flower center': 0
-openverse 'giant corpse flower center': 0
-commons 'Rafflesia petal texture macro': 0
-openverse 'Rafflesia petal texture macro': 0
+wikipedia 'Lesser flamingo': 4
+wikipedia 'Lesser flamingo': 2
+wikipedia 'Lake Titicaca': 2
+wikipedia 'American flamingo': 2
+commons 'lesser flamingo caustic lake': 0
+openverse 'lesser flamingo caustic lake': 0
+commons 'flamingo flock steaming water': 0
+openverse 'flamingo flock steaming water': 0
+commons 'flamingo legs in water': 2
+openverse 'flamingo legs in water': 2
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -181,7 +176,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 10 -> ['cm', 'wp']
+candidates: 14 -> ['cm', 'ov', 'wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -192,28 +187,32 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 judge ok via gemini-3.8-flash
-score  9.0 wp    05_wp.jpg | Rafflesia_arnoldii_Bengkulu_01.jpg - SofianRafflesia (CC BY-
-score  9.0 cm    09_cm.jpg | Rafflesia arnoldii Bengkulu 01.jpg - SofianRafflesia (CC BY-
-score  9.0 cm    10_cm.jpg | A blooming Raflesia arnoldi.jpg - Neisyaranifauzia (CC BY-SA
-score  8.0 wp    01_wp.jpg | Rafflesia_arnoldii,_Sumatra.jpg - LukeTriton (CC BY-SA 4.0) 
-score  8.0 wp    03_wp.jpg | Rafflesia arnoldii, Sumatra.jpg - LukeTriton (CC BY-SA 4.0) 
-score  8.0 wp    06_wp.jpg | Bunga Rafflesia Di Akar Gantung.jpg - Maizal  (CC BY-SA 4.0)
-score  6.0 wp    04_wp.jpg | Rafflesia arnoldii and buds.JPG - Raphaelhui (talk) (CC BY-S
-score  2.0 wp    02_wp.jpg | Rafflesia.jpg - PlusMinus (CC BY-SA 3.0) via Wikimedia
-score  1.0 wp    07_wp.jpg | Amazon_Spheres_from_6th_Avenue,_April_2020.jpg - SounderBruc
-score  1.0 wp    08_wp.jpg | Amazon Spheres common area 201901.jpg - Evan Chakroff (CC BY
-slide 4: kept 4 of 10: [('wp', 9.0), ('cm', 9.0), ('cm', 9.0), ('wp', 8.0)]
+score  7.0 wp    09_wp.jpg | American_Flamingo_JG.jpg - JeffreyGammon (CC BY 4.0) via Wik
+score  7.0 cm    11_cm.jpg | Greater Flamingo Feeding One Leg Pallikaranai Apr22 D72 2346
+score  6.0 wp    01_wp.jpg | Flock_of_Lesser_Flamingo_along_with_juvenile_near_Jamnagar_r
+score  6.0 wp    02_wp.jpg | Flock of Lesser Flamingo along with juvenile near Jamnagar r
+score  6.0 wp    04_wp.jpg | Lesser and Greater Flamingo, Nakuru, KE imported from iNatur
+score  6.0 wp    07_wp.jpg | Alpaca y la isla Challeca.jpg - EEJCC (CC BY-SA 4.0) via Wik
+score  6.0 wp    10_wp.jpg | American Flamingo - Flickr - btrentler.jpg - Brandon Trentle
+score  5.0 wp    03_wp.jpg | Lesser Flamingo, Phoenicopterus minor at Marievale Nature Re
+score  4.0 cm    12_cm.jpg | A greater Flamingo one leg stand.jpg - Deepak Sundar (CC BY-
+score  3.0 wp    08_wp.jpg | Bird on the Uros islands (3399304315).jpg - Leonora (Ellie) 
+score  0.0 wp    05_wp.jpg | Flock_of_Lesser_Flamingo_along_with_juvenile_near_Jamnagar_r
+score  0.0 wp    06_wp.jpg | Flock of Lesser Flamingo along with juvenile near Jamnagar r
+score    0 ov    13_ov.jpg | Animals Birds - Gaetano Cessati (CC CC0) via Openverse
+score    0 ov    14_ov.jpg | Animals Birds - Ray Hennessy (CC CC0) via Openverse
+slide 4: kept 4 of 14: [('wp', 7.0), ('cm', 7.0), ('wp', 6.0), ('wp', 6.0)]
 == out/media/media-5/media.log
-wikipedia 'Greta oto': 4
-wikipedia 'Greta oto': 2
-wikipedia 'Greta oto': 2
-wikipedia 'Pieris rapae': 2
-commons 'glasswing butterfly transparent wings': 1
-openverse 'glasswing butterfly transparent wings': 0
-commons 'Greta oto on flower': 2
-openverse 'Greta oto on flower': 0
-commons 'transparent butterfly wing texture': 0
-openverse 'transparent butterfly wing texture': 0
+wikipedia 'Tardigrade': 4
+wikipedia 'Soil animals': 2
+wikipedia 'Balloon Experiments with Amateur Radio': 0
+wikipedia 'Astrobiology': 2
+commons 'tardigrade electron microscope sem': 2
+openverse 'tardigrade electron microscope sem': 0
+commons 'water bear micro photography': 2
+openverse 'water bear micro photography': 0
+commons 'tardigrade space vacuum render': 0
+openverse 'tardigrade space vacuum render': 0
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -224,7 +223,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 13 -> ['cm', 'wp']
+candidates: 12 -> ['cm', 'wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -235,20 +234,19 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 judge ok via gemini-3.8-flash
-score  9.0 wp    01_wp.jpg | Greta_oto.jpg - David Tiller (CC BY-SA 3.0) via Wikimedia
-score  9.0 wp    02_wp.jpg | E3000 - the wings-become-windows butterfly. (by-sa).jpg - Ed
-score  9.0 wp    05_wp.jpg | Greta oto.jpg - David Tiller (CC BY-SA 3.0) via Wikimedia
-score  9.0 wp    06_wp.jpg | Greta_oto.jpg - David Tiller (CC BY-SA 3.0) via Wikimedia
-score  9.0 wp    07_wp.jpg | E3000 - the wings-become-windows butterfly. (by-sa).jpg - Ed
-score  9.0 wp    08_wp.jpg | Greta_oto.jpg - David Tiller (CC BY-SA 3.0) via Wikimedia
-score  9.0 wp    09_wp.jpg | E3000 - the wings-become-windows butterfly. (by-sa).jpg - Ed
-score  8.0 wp    04_wp.jpg | Greta Oto Glass-winged Butterfly at Juréia-Itatins Ecologica
-score  8.0 cm    13_cm.jpg | Glasswing. Greta oto (41542255311).jpg - gailhampshire from 
-score  8.0 cm    14_cm.jpg | Glasswing. Greta oto (26673040937).jpg - gailhampshire from 
-score  7.0 cm    12_cm.jpg | Glasswing butterflies (22080292201).jpg - Sarah Ward (CC BY 
-score  1.0 wp    10_wp.jpg | Pieris.rapae.mounted.jpg - Sarefo (CC BY-SA 3.0) via Wikimed
-score  1.0 wp    11_wp.jpg | A small white feeding on a lavender flower.jpg - Kitten Goes
-slide 5: kept 4 of 13: [('wp', 9.0), ('wp', 9.0), ('wp', 9.0), ('wp', 9.0)]
+score  8.0 cm    10_cm.jpg | SEM image of Milnesium tardigradum in active state - journal
+score  7.0 wp    01_wp.jpg | SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal
+score  3.0 wp    02_wp.jpg | 'Ark van Noach 3.0' door Arno Coenen, Eusebiuskerk, Arnhem 0
+score  2.0 wp    07_wp.jpg | Rotifera (Genusː Philodina) - 40X view.jpg - Juan Carlos Fon
+score  2.0 wp    08_wp.jpg | MarsCuriosityRover-Drilling-Sol170++-2.jpg - NASA / JPL-Calt
+score  2.0 wp    09_wp.jpg | 951 Gaspra.jpg - NASA (Public domain) via Wikimedia
+score  1.0 wp    03_wp.jpg | Antennacanthopodia.jpg - PaleoEquii (CC BY-SA 4.0) via Wikim
+score  1.0 cm    11_cm.jpg | Electrophoretic separation of protein lysates of tardigrades
+score  0.0 wp    04_wp.jpg | Aptostichus simus Monterey County.jpg - Jason Bond, Auburn U
+score  0.0 wp    05_wp.jpg | A gopher is looking around.jpg - VSerebrenikov (CC BY 4.0) v
+score  0.0 cm    12_cm.jpg | Infrared HDR St Mary's church Buxhall Suffolk (6224395900).j
+score  0.0 cm    13_cm.jpg | Infrared St Peter's church Merton Norfolk (2971837106).jpg -
+slide 5: kept 2 of 12: [('cm', 8.0), ('wp', 7.0)]
 == out/media/media-6/media.log
 hook/outro: visuals come from the fact slides
 == out/tts/tts-0/tts.log
@@ -261,7 +259,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 330800 bytes)
+TTS ok (key idx 0, schema 0, 247280 bytes)
 == out/tts/tts-1/tts.log
 key#0: valid
 key#1: INVALID
@@ -272,7 +270,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 427280 bytes)
+TTS ok (key idx 0, schema 0, 451760 bytes)
 == out/tts/tts-2/tts.log
 key#0: valid
 key#1: INVALID
@@ -283,7 +281,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 414800 bytes)
+TTS ok (key idx 0, schema 0, 484880 bytes)
 == out/tts/tts-3/tts.log
 key#0: valid
 key#1: INVALID
@@ -294,7 +292,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 529520 bytes)
+TTS ok (key idx 0, schema 0, 495440 bytes)
 == out/tts/tts-4/tts.log
 key#0: valid
 key#1: INVALID
@@ -305,7 +303,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 329360 bytes)
+TTS ok (key idx 0, schema 0, 447920 bytes)
 == out/tts/tts-5/tts.log
 key#0: valid
 key#1: INVALID
@@ -316,7 +314,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 507440 bytes)
+TTS ok (key idx 0, schema 0, 527120 bytes)
 == out/tts/tts-6/tts.log
 key#0: valid
 key#1: INVALID
@@ -327,4 +325,4 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 305840 bytes)
+TTS ok (key idx 0, schema 0, 297200 bytes)
