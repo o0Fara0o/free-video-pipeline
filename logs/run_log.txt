@@ -1,17 +1,24 @@
 == out/logs/assemble.log
-total 50.9s, slides [5.2, 8.4, 6.4, 9.5, 6.1, 10.8, 4.5]
-slide 1: 2 judged assets
-slide 2: 1 judged assets
+total 70.3s, slides [7.2, 11.3, 8.3, 12.5, 13.2, 10.4, 7.4]
+slide 1: 3 judged assets
+slide 2: 4 judged assets
 slide 3: 2 judged assets
-slide 4: 1 judged assets
+slide 4: 4 judged assets
 slide 5: 1 judged assets
 ffmpeg exit 0
 == out/media/media-0/media.log
 hook/outro: visuals come from the fact slides
 == out/media/media-1/media.log
-wikipedia 'Honey Jar Project': 0
-commons 'honey jar': 2
-openverse 'honey jar': 2
+wikipedia 'Wombat': 4
+wikipedia 'Dante Gabriel Rossetti': 2
+wikipedia 'Diprotodon': 2
+wikipedia 'Wombat': 2
+commons 'wombat portrait outdoors': 0
+openverse HTTP 403
+commons 'wombat cube droppings close up': 0
+openverse 'wombat cube droppings close up': 0
+commons 'baby wombat in wild': 0
+openverse 'baby wombat in wild': 0
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -22,7 +29,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 4 -> ['cm', 'ov']
+candidates: 10 -> ['wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -33,93 +40,127 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 judge gemini-3.8-flash HTTP 503
-judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
-judge ok via gemini-3.7-flash
-score  8.0 ov    04_ov.jpg | Small Honey Jar with Honeycomb - Alabama Extension (CC CC0) 
-score  7.0 ov    03_ov.jpg | Big Honey Jar - Alabama Extension (CC CC0) via Openverse
-score  4.0 cm    02_cm.jpg | Antique Glass Honey Jar With Rusted Metal Cap (31009798197).
-score  3.0 cm    01_cm.jpg | Three French monofloral honey jars.jpg - Hayden Soloviev (CC
-slide 1: kept 2 of 4: [('ov', 8.0), ('ov', 7.0)]
-== out/media/media-2/media.log
-wikipedia 'octopus': 4
-commons 'octopus': 2
-openverse 'octopus': 2
-key#0: valid
-key#1: INVALID
-key#2: valid
-key#3: valid
-key#4: valid
-key#5: valid
-key#6: valid
-key#7: valid
-key#8: INVALID
-gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 8 -> ['cm', 'ov', 'wp']
-key#0: valid
-key#1: INVALID
-key#2: valid
-key#3: valid
-key#4: valid
-key#5: valid
-key#6: valid
-key#7: valid
-key#8: INVALID
-judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
-judge ok via gemini-3.8-flash
-score  8.0 wp    01_wp.jpg | Octopus2.jpg - albert kok (CC BY-SA 3.0) via Wikimedia
-score  3.0 wp    04_wp.jpg | Argonauta argo Merculiano.jpg - Comingio Merculiano (1845–19
-score  3.0 wp    06_wp.jpg | Bathypolypus valdiviae.jpg - Ewald Heinrich Rübsaamen (Publi
-score  3.0 cm    07_cm.jpg | Octopus vulgaris Merculiano.jpg - Comingio Merculiano (1845-
-score  3.0 cm    08_cm.jpg | Octopus as food at Noryangjin Fisheries Wholesale Market in 
-score  2.0 wp    02_wp.jpg | AMI - Oktopusvase.jpg - Wolfgang Sauber (Public domain) via 
-score  0.0 ov    09_ov.jpg | Octopus stinkhorn.(Clathrus archeri) - Bernard Spragg (CC PD
-score  0.0 ov    10_ov.jpg | Octopus Fungus. - Bernard Spragg (CC PDM) via Openverse
-slide 2: kept 1 of 8: [('wp', 8.0)]
-== out/media/media-3/media.log
-wikipedia 'Venus (planet)': 4
-commons 'Venus planet': 2
-openverse 'Venus planet': 2
-key#0: valid
-key#1: INVALID
-key#2: valid
-key#3: valid
-key#4: valid
-key#5: valid
-key#6: valid
-key#7: valid
-key#8: INVALID
-gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 11 -> ['cm', 'nasa', 'ov', 'wp']
-key#0: valid
-key#1: INVALID
-key#2: valid
-key#3: valid
-key#4: valid
-key#5: valid
-key#6: valid
-key#7: valid
-key#8: INVALID
-judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
-judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge gemini-3.8-flash HTTP 503
 judge gemini-3.7-flash HTTP 503
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge gemini-3.6-flash HTTP 503
+judge ok via gemini-3.6-flash
+score  7.0 wp    01_wp.jpg | Vombatus_ursinus_-Maria_Island_National_Park.jpg - JJ Harris
+score  7.0 wp    05_wp.jpg | Vombatus ursinus -Maria Island National Park.jpg - JJ Harris
+score  7.0 wp    11_wp.jpg | Vombatus_ursinus_-Maria_Island_National_Park.jpg - JJ Harris
+score  4.0 wp    03_wp.jpg | Fatso at Olympic Park.jpg - Saberwyn (CC BY-SA 3.0) via Wiki
+score  4.0 wp    10_wp.jpg | Condamine River ChinchillaQLD 2012mar.JPG - Zorin09 (CC BY-S
+score  3.0 wp    02_wp.jpg | Diprotodon optatum (2).jpg - Creator:Dmitry Bogdanov (CC BY 
+score  3.0 wp    06_wp.jpg | William_Holman_Hunt_-_Portrait_of_Dante_Gabriel_Rossetti_at_
+score  3.0 wp    08_wp.jpg | Diprotodon_australis_skeleton_1.JPG - Ghedoghedo (CC BY-SA 3
+score  3.0 wp    12_wp.jpg | Diprotodon optatum (2).jpg - Creator:Dmitry Bogdanov (CC BY 
+score  2.0 wp    07_wp.jpg | 16 Cheyne Walk 03.JPG - Edwardx (CC BY-SA 3.0) via Wikimedia
+slide 1: kept 3 of 10: [('wp', 7.0), ('wp', 7.0), ('wp', 7.0)]
+== out/media/media-2/media.log
+wikipedia 'Mantis shrimp': 4
+wikipedia 'Alpheidae': 2
+wikipedia 'Mantis shrimp': 2
+wikipedia 'Mantis shrimp': 2
+commons 'peacock mantis shrimp underwater': 2
+openverse 'peacock mantis shrimp underwater': 1
+commons 'mantis shrimp punch cavitation': 0
+openverse 'mantis shrimp punch cavitation': 0
+commons 'mantis shrimp complex eyes': 0
+openverse 'mantis shrimp complex eyes': 0
+key#0: valid
+key#1: INVALID
+key#2: valid
+key#3: valid
+key#4: valid
+key#5: valid
+key#6: valid
+key#7: valid
+key#8: INVALID
+gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
+candidates: 13 -> ['cm', 'ov', 'wp']
+key#0: valid
+key#1: INVALID
+key#2: valid
+key#3: valid
+key#4: valid
+key#5: valid
+key#6: valid
+key#7: valid
+key#8: INVALID
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
 judge gemini-3.7-flash HTTP 503
 judge ok via gemini-3.6-flash
-score  7.0 wp    01_wp.jpg | Venus_from_Mariner_10.jpg - NASA/JPL-Caltech (Public domain)
-score  7.0 cm    05_cm.jpg | PIA23791-Venus-RealAndEnhancedContrastViews-20200608 (croppe
-score  4.0 nasa  10_nasa.jpg | Venus Transit Event - NASA (public domain)
-score  3.0 wp    02_wp.jpg | Crab Nebula.jpg - NASA, ESA, J. Hester and A. Loll (Arizona 
-score  3.0 wp    03_wp.jpg | Dresden Codex p09.jpg - Unknown authorUnknown author (Public
-score  3.0 wp    04_wp.jpg | Earth-moon.jpg - Apollo 8 crewmember Bill Anders (Public dom
-score  3.0 ov    07_ov.jpg | BepiColombo skims past Venus - europeanspaceagency (CC BY-SA
-score  3.0 ov    09_ov.jpg | Venus, Earth and the Milky Way photographed by NAS - freespa
-score  3.0 nasa  12_nasav.mp4 | NASA's Return to Venus - NASA (public domain)
-score    0 cm    06_cm.jpg | Mercury, Venus and the Moon Align.jpg - ESO/Y. Beletsky (CC 
-score    0 nasa  11_nasa.jpg | Venus - Eistla Region - NASA (public domain)
-slide 3: kept 2 of 11: [('wp', 7.0), ('cm', 7.0)]
+score  7.0 wp    01_wp.jpg | OdontodactylusScyllarus2.jpg - Roy L. Caldwell, Department o
+score  7.0 wp    04_wp.jpg | Careful now... (29866247452).jpg - Christian Gloor from Waka
+score  7.0 wp    09_wp.jpg | OdontodactylusScyllarus2.jpg - Roy L. Caldwell, Department o
+score  7.0 cm    11_cm.jpg | Camarón mantis (Odontodactylus scyllarus), Anilao, Filipinas
+score  7.0 cm    12_cm.jpg | Mantis-Shrimp-Eyes.jpg - Daniel Sasse (CC BY 4.0) via Wikime
+score  6.0 ov    13_ov.jpg | 2024 siladen peacock mantis shrimpdetails - q.phia (CC BY) v
+score  5.0 wp    02_wp.jpg | Austrosquilla osculans 61399682.jpg - Christopher Mark (CC B
+score  5.0 wp    08_wp.jpg | Austrosquilla osculans 61399682.jpg - Christopher Mark (CC B
+score  5.0 wp    10_wp.jpg | Austrosquilla osculans 61399682.jpg - Christopher Mark (CC B
+score  4.0 wp    05_wp.jpg | Alpheus_distinguendus.jpg - OpenCage (CC BY-SA 2.5) via Wiki
+score  4.0 wp    06_wp.jpg | Alpheus distinguendus.jpg - OpenCage (CC BY-SA 2.5) via Wiki
+score  3.0 wp    03_wp.jpg | Banhkhotomtit.JPG - unknown (CC0) via Wikimedia
+score    0 wp    07_wp.jpg | OdontodactylusScyllarus2.jpg - Roy L. Caldwell, Department o
+slide 2: kept 4 of 13: [('wp', 7.0), ('wp', 7.0), ('wp', 7.0), ('cm', 7.0)]
+== out/media/media-3/media.log
+wikipedia 'Badab-e Surt': 3
+wikipedia 'badab e surt terraces sunset': 0
+wikipedia 'Hierve el Agua': 2
+wikipedia 'Huanglong Scenic and Historic Interest Area': 2
+commons 'badab e surt terraces sunset': 0
+openverse 'badab e surt terraces sunset': 0
+commons 'badab e surt mineral pool close up': 0
+openverse 'badab e surt mineral pool close up': 0
+commons 'badab e surt landscape view': 0
+openverse 'badab e surt landscape view': 0
+key#0: valid
+key#1: INVALID
+key#2: valid
+key#3: valid
+key#4: valid
+key#5: valid
+key#6: valid
+key#7: valid
+key#8: INVALID
+gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
+candidates: 7 -> ['wp']
+key#0: valid
+key#1: INVALID
+key#2: valid
+key#3: valid
+key#4: valid
+key#5: valid
+key#6: valid
+key#7: valid
+key#8: INVALID
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge ok via gemini-3.6-flash
+score  7.0 wp    01_wp.jpg | Badab-e_Surt_Samaee.jpg - Samaee (CC BY 3.0) via Wikimedia
+score  7.0 wp    03_wp.jpg | Badab-e Surt Samaee.jpg - Samaee (CC BY 3.0) via Wikimedia
+score  5.0 wp    04_wp.jpg | Badab Surt Najafi1.jpg - Hamid Najafi (CC BY 2.0) via Wikime
+score  3.0 wp    05_wp.jpg | HierveElAguaMexico1.jpg - The original uploader was Lavintzi
+score  3.0 wp    07_wp.jpg | 1_huanglong_pools_aerial_2011.jpg - chensiyuan (CC BY-SA 4.0
+score  3.0 wp    08_wp.jpg | 1 huanglong 2.jpg - chensiyuan (CC BY-SA 4.0) via Wikimedia
+score  2.0 wp    06_wp.jpg | BathhouseHierveAgua.JPG - AlejandroLinaresGarcia (CC BY-SA 4
+slide 3: kept 2 of 7: [('wp', 7.0), ('wp', 7.0)]
 == out/media/media-4/media.log
-wikipedia 'banana': 4
-commons 'banana': 0
-openverse 'banana': 2
+wikipedia 'Titan (moon)': 4
+wikipedia 'Atmosphere of Titan': 2
+wikipedia 'Atmosphere of Titan': 2
+wikipedia 'Titan (moon)': 2
+commons 'titan moon surface methane lake': 0
+openverse 'titan moon surface methane lake': 2
+commons 'cassini titan atmosphere saturn': 2
+openverse 'cassini titan atmosphere saturn': 2
+commons 'titan methane rain landscape': 0
+openverse 'titan methane rain landscape': 0
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -130,7 +171,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 6 -> ['ov', 'wp']
+candidates: 19 -> ['cm', 'nasa', 'ov', 'wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -140,18 +181,41 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-judge ok via gemini-3.8-flash
-score  3.0 wp    05_wp.jpg | Arapaima on a plate.jpg - Manuelito2021consupadre (CC BY-SA 
-score  2.0 wp    04_wp.jpg | Acta Eruditorum - III musa arabum pala plinii, 1734 – BEIC 1
-score  1.0 wp    02_wp.jpg | 14-QWSTION-BANANATEX-STRIPPING-LAUSCHSICHT.jpg - BANANATEX (
-score  0.0 wp    03_wp.jpg | 48-QWSTION-BANANATEX-LOOM-LAUSCHSICHT.jpg - BANANATEX (CC BY
-score  0.0 ov    07_ov.jpg | Marines attached to 23rd Marines rest at front aft - Signal 
-score  0.0 ov    08_ov.jpg | Banana Beach - Axel Bührmann (CC PDM) via Openverse
-slide 4: kept 0 of 6: []
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge ok via gemini-3.6-flash
+score  7.0 wp    06_wp.jpg | Titan-Complex_'Anti-greenhouse'.jpg - unknown (Public domain
+score  7.0 wp    08_wp.jpg | Titan-Complex_'Anti-greenhouse'.jpg - unknown (Public domain
+score  7.0 nasa  19_nasa.jpg | Titan's Rimmed Lakes (Artist's Concept) - NASA (public domai
+score  6.0 wp    01_wp.jpg | Titan_in_true_color_by_Kevin_M._Gill.jpg - NASA/JPL-Caltech/
+score  6.0 wp    10_wp.jpg | Titan_in_true_color_by_Kevin_M._Gill.jpg - NASA/JPL-Caltech/
+score  6.0 cm    16_cm.jpg | Titan globe.jpg - NASA/JPL/Space Science Institute (Public d
+score  5.0 cm    15_cm.jpg | Saturn during Equinox.jpg - NASA / JPL / Space Science Insti
+score  3.0 wp    03_wp.jpg | Caspar Netscher - Christiaan Huygens, the astronomer, 1671.j
+score  3.0 wp    04_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
+score  3.0 wp    05_wp.jpg | Crab Nebula.jpg - NASA, ESA, J. Hester and A. Loll (Arizona 
+score  3.0 wp    07_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
+score  3.0 wp    09_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
+score  3.0 wp    12_wp.jpg | Caspar Netscher - Christiaan Huygens, the astronomer, 1671.j
+score  3.0 ov    13_ov.jpg | Titan (NIRCam) - James Webb Space Telescope (CC BY) via Open
+score  3.0 ov    17_ov.jpg | Titan (NIRCam) - James Webb Space Telescope (CC BY) via Open
+score  3.0 nasa  20_nasa.jpg | Titan Lakes - NASA (public domain)
+score  2.0 ov    14_ov.jpg | Titan (NIRCam, annotated) - James Webb Space Telescope (CC B
+score  2.0 ov    18_ov.jpg | Titan (NIRCam, annotated) - James Webb Space Telescope (CC B
+slide 4: kept 4 of 18: [('wp', 7.0), ('wp', 7.0), ('nasa', 7.0), ('wp', 6.0)]
 == out/media/media-5/media.log
-wikipedia 'Qajar Iran': 4
-commons 'qanat Iran': 0
-openverse 'qanat Iran': 0
+wikipedia 'Tardigrade': 4
+wikipedia 'Soil animals': 2
+wikipedia 'Green (The Bear)': 0
+wikipedia 'Cryptobiosis': 0
+commons 'tardigrade electron microscope sem': 0
+openverse 'tardigrade electron microscope sem': 0
+commons 'water bear on green moss': 2
+openverse 'water bear on green moss': 1
+commons 'tardigrade cryptobiosis tun': 0
+openverse 'tardigrade cryptobiosis tun': 0
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -162,7 +226,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 4 -> ['wp']
+candidates: 9 -> ['cm', 'ov', 'wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -174,19 +238,18 @@ key#7: valid
 key#8: INVALID
 judge gemini-3.8-flash HTTP 503
 judge gemini-3.8-flash HTTP 503
-judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
-judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
-judge gemini-3.6-flash HTTP 503
-judge gemini-3.6-flash HTTP 503
-judge ok via gemini-3.5-flash
-score  3.0 wp    01_wp.jpg | Battle Between Persians and Russians - State Hermitage Museu
-score  3.0 wp    02_wp.jpg | Brooklyn Museum - Mozaffar al-Din Shah and Attendants Seated
-score  3.0 wp    05_wp.jpg | Golestan Palace Album No. 1417-2.jpg - 
-Unknown photographer
-score  2.0 wp    06_wp.jpg | Gulistan-Treaty.jpg - en:User:Siamax
-
-Original uploader was 
-slide 5: kept 0 of 4: []
+judge gemini-3.7-flash HTTP 503
+judge ok via gemini-3.7-flash
+score  8.0 wp    01_wp.jpg | SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal
+score  3.0 wp    02_wp.jpg | 'Ark van Noach 3.0' door Arno Coenen, Eusebiuskerk, Arnhem 0
+score  3.0 ov    10_ov.jpg | #3 Green Velvet Texture - vanhookc (CC BY-SA) via Openverse
+score  2.0 wp    07_wp.jpg | Rotifera (Genusː Philodina) - 40X view.jpg - Juan Carlos Fon
+score  1.0 wp    03_wp.jpg | Antennacanthopodia.jpg - PaleoEquii (CC BY-SA 4.0) via Wikim
+score  0.0 wp    04_wp.jpg | Aptostichus simus Monterey County.jpg - Jason Bond, Auburn U
+score  0.0 wp    05_wp.jpg | A gopher is looking around.jpg - VSerebrenikov (CC BY 4.0) v
+score  0.0 cm    08_cm.jpg | Ukraine, Krym, Partenit - Monastyrskiy Cape WMID2789688.jpg 
+score  0.0 cm    09_cm.jpg | Raising HMS Eurydice in the Channel, off the Isle of Wight I
+slide 5: kept 1 of 9: [('wp', 8.0)]
 == out/media/media-6/media.log
 hook/outro: visuals come from the fact slides
 == out/tts/tts-0/tts.log
@@ -199,7 +262,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 228560 bytes)
+TTS ok (key idx 0, schema 0, 322640 bytes)
 == out/tts/tts-1/tts.log
 key#0: valid
 key#1: INVALID
@@ -210,7 +273,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 380240 bytes)
+TTS ok (key idx 0, schema 0, 521360 bytes)
 == out/tts/tts-2/tts.log
 key#0: valid
 key#1: INVALID
@@ -221,7 +284,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 285680 bytes)
+TTS ok (key idx 0, schema 0, 379280 bytes)
 == out/tts/tts-3/tts.log
 key#0: valid
 key#1: INVALID
@@ -232,7 +295,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 436880 bytes)
+TTS ok (key idx 0, schema 0, 580400 bytes)
 == out/tts/tts-4/tts.log
 key#0: valid
 key#1: INVALID
@@ -243,7 +306,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 273200 bytes)
+TTS ok (key idx 0, schema 0, 611600 bytes)
 == out/tts/tts-5/tts.log
 key#0: valid
 key#1: INVALID
@@ -254,7 +317,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 495920 bytes)
+TTS ok (key idx 0, schema 0, 477680 bytes)
 == out/tts/tts-6/tts.log
 key#0: valid
 key#1: INVALID
@@ -265,4 +328,4 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 197360 bytes)
+TTS ok (key idx 0, schema 0, 334640 bytes)
