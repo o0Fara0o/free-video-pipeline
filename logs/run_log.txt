@@ -1,176 +1,24 @@
 == out/logs/assemble.log
-total 65.4s, slides [6.8, 9.9, 10.0, 10.4, 10.2, 10.5, 7.6]
-slide 1: 2 judged assets
+total 65.9s, slides [8.3, 8.3, 12.0, 10.6, 10.1, 9.5, 7.1]
+slide 1: 3 judged assets
 slide 2: 4 judged assets
 slide 3: 4 judged assets
 slide 4: 4 judged assets
-slide 5: 1 judged assets
+slide 5: 4 judged assets
 ffmpeg exit 0
 == out/media/media-0/media.log
 hook/outro: visuals come from the fact slides
 == out/media/media-1/media.log
-wikipedia 'Platypus': 4
-wikipedia 'Fluorescence': 2
-wikipedia 'platypus swimming underwater closeup': 0
-wikipedia 'Biofluorescence': 0
-commons 'platypus glowing uv light': 0
-openverse 'platypus glowing uv light': 0
-commons 'platypus swimming underwater closeup': 0
-openverse 'platypus swimming underwater closeup': 0
-commons 'ultraviolet biofluorescent mammal': 0
-openverse 'ultraviolet biofluorescent mammal': 0
-key#0: valid
-key#1: INVALID
-key#2: valid
-key#3: valid
-key#4: valid
-key#5: valid
-key#6: valid
-key#7: valid
-key#8: INVALID
-gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 6 -> ['wp']
-key#0: valid
-key#1: INVALID
-key#2: valid
-key#3: valid
-key#4: valid
-key#5: valid
-key#6: valid
-key#7: valid
-key#8: INVALID
-judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
-judge gemini-3.8-flash HTTP 503
-judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
-judge gemini-3.7-flash HTTP 503
-judge ok via gemini-3.6-flash
-score  6.0 wp    01_wp.jpg | Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.j
-score  6.0 wp    05_wp.jpg | Duck-billed platypus (Ornithorhynchus anatinus) Scottsdale.j
-score  3.0 wp    06_wp.jpg | Duck-billed platypus (Ornithorhynchus anatinus) Scottsdale 4
-score  2.0 wp    02_wp.jpg | "Nam Sang Woo Safety Matches" platypus matchbox label art - 
-score  2.0 wp    07_wp.jpg | Fluorescent_minerals_hg.jpg - (Hgrobe 06:16, 26 April 2006 (
-score    0 wp    09_wp.jpg | Art exhibition under black light.jpg - Jorge (CC BY-SA 3.0) 
-slide 1: kept 2 of 6: [('wp', 6.0), ('wp', 6.0)]
-== out/media/media-2/media.log
-wikipedia 'Io (moon)': 4
-wikipedia 'Io (moon)': 2
-wikipedia 'Io (moon)': 2
-wikipedia 'Io (moon)': 2
-commons 'Io moon Jupiter volcanic plume': 2
-openverse 'Io moon Jupiter volcanic plume': 0
-commons 'Io surface sulfur craters': 2
-openverse 'Io surface sulfur craters': 0
-commons 'Io and Jupiter space view': 0
-openverse 'Io and Jupiter space view': 1
-key#0: valid
-key#1: INVALID
-key#2: valid
-key#3: valid
-key#4: valid
-key#5: valid
-key#6: valid
-key#7: valid
-key#8: INVALID
-gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 16 -> ['cm', 'nasa', 'ov', 'wp']
-key#0: valid
-key#1: INVALID
-key#2: valid
-key#3: valid
-key#4: valid
-key#5: valid
-key#6: valid
-key#7: valid
-key#8: INVALID
-judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
-judge gemini-3.8-flash HTTP 503
-judge gemini-3.7-flash HTTP 503
-judge gemini-3.7-flash HTTP 503
-judge ok via gemini-3.6-flash
-score  7.0 nasa  24_nasa.jpg | Color Mosaic and Active Volcanic Plumes on Io - NASA (public
-score  6.0 wp    01_wp.jpg | Io_highest_resolution_natural_color.png - NASA (Public domai
-score  6.0 wp    06_wp.jpg | Io_highest_resolution_natural_color.png - NASA (Public domai
-score  6.0 wp    09_wp.jpg | Io_highest_resolution_natural_color.png - NASA (Public domai
-score  6.0 wp    12_wp.jpg | Io_highest_resolution_natural_color.png - NASA (Public domai
-score  6.0 ov    23_ov.jpg | IO Over Jupiter - NASA's Voyager 1 - 1979 - Andrea Luck (CC 
-score  5.0 cm    17_cm.jpg | Io VGR South polar color mosaic.jpg - NASA / Jet Propulsion 
-score  5.0 cm    18_cm.jpg | PIA00327 crop.jpg - NASA / Jet Propulsion Laboratory / USGS 
-score  4.0 wp    03_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
-score  4.0 wp    08_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
-score  4.0 wp    11_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
-score  4.0 wp    14_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
-score  3.0 wp    04_wp.jpg | Crab Nebula.jpg - NASA, ESA, J. Hester and A. Loll (Arizona 
-score  3.0 wp    05_wp.jpg | Earth-moon.jpg - Apollo 8 crewmember Bill Anders (Public dom
-score  3.0 cm    15_cm.jpg | Plume of Gas and Dust Spouts From Volcanic Eruption on Io (1
-score  3.0 cm    16_cm.jpg | Erupting Volcano on Jupiter's Moon Io.jpg - NASA Hubble (CC 
-slide 2: kept 4 of 16: [('nasa', 7.0), ('wp', 6.0), ('wp', 6.0), ('wp', 6.0)]
-== out/media/media-3/media.log
-wikipedia 'Ali-Sadr Cave': 4
-wikipedia 'Ali-Sadr Cave': 2
-wikipedia 'Stalactite': 2
-wikipedia 'Waitomo Glowworm Cave': 2
-commons 'Ali Sadr cave Hamadan Iran': 0
-openverse 'Ali Sadr cave Hamadan Iran': 0
-commons 'limestone stalactites cave ceiling': 2
-openverse 'limestone stalactites cave ceiling': 2
-commons 'underground cave boat ride': 2
-openverse 'underground cave boat ride': 2
-key#0: valid
-key#1: INVALID
-key#2: valid
-key#3: valid
-key#4: valid
-key#5: valid
-key#6: valid
-key#7: valid
-key#8: INVALID
-gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 18 -> ['cm', 'ov', 'wp']
-key#0: valid
-key#1: INVALID
-key#2: valid
-key#3: valid
-key#4: valid
-key#5: valid
-key#6: valid
-key#7: valid
-key#8: INVALID
-judge gemini-3.8-flash HTTP 503
-judge gemini-3.8-flash HTTP 503
-judge gemini-3.7-flash HTTP 503
-judge gemini-3.7-flash HTTP 503
-judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
-judge ok via gemini-3.6-flash
-score  8.0 wp    01_wp.jpg | Ali_Sadr_Cave,_Hamadan_Province,_Iran,siamak_sabet.jpg - Sia
-score  8.0 wp    04_wp.jpg | Ali Sadr Cave, Hamadan Province, Iran,siamak sabet.jpg - Sia
-score  8.0 wp    05_wp.jpg | Ali_Sadr_Cave,_Hamadan_Province,_Iran,siamak_sabet.jpg - Sia
-score  7.0 wp    09_wp.jpg | Glowworm_Grotto,_Waitomo_Glowworm_Cave.jpg - Michael Williso
-score  7.0 cm    11_cm.jpg | Stalactites and developed karst formations on the ceiling an
-score  7.0 ov    13_ov.jpg | Gouffre de Padirac - www.mgaylard.co.uk and thanks for looki
-score  6.0 wp    08_wp.jpg | Calthemite straw stalactites - air movement.jpg - Garry K Sm
-score  6.0 wp    10_wp.jpg | 'Cathedral' in Waitomo Cave.jpg - Karora (Public domain) via
-score  5.0 cm    12_cm.jpg | Broken travertine stalactites (Crystal Onyx Cave, near Cave 
-score  5.0 ov    14_ov.jpg | Gouffre de Padirac - www.mgaylard.co.uk and thanks for looki
-score  4.0 ov    17_ov.jpg | Suspension bridge in Hidden River Cave (Horse Cave - James S
-score  3.0 cm    15_cm.jpg | Hidden River Cave (Horse Cave, Kentucky, USA) 3.jpg - James 
-score  3.0 cm    16_cm.jpg | Hidden River Cave (Horse Cave, Kentucky, USA) 4.jpg - James 
-score  3.0 ov    18_ov.jpg | Hidden River Cave (Horse Cave, Kentucky, USA) 2 - James St. 
-score  2.0 wp    07_wp.jpg | Labeled_speleothems.jpg - Dave Bunnell / Under Earth Images 
-score  1.0 wp    02_wp.jpg | ALI SADR CAVE DISCOVERS.jpg - Alborzagros (CC BY-SA 3.0) via
-score  1.0 wp    03_wp.jpg | Ali-Sadr Cave.jpg - Reza babaeian (CC BY-SA 3.0) via Wikimed
-score    0 wp    06_wp.jpg | ALI SADR CAVE DISCOVERS.jpg - Alborzagros (CC BY-SA 3.0) via
-slide 3: kept 4 of 18: [('wp', 8.0), ('wp', 8.0), ('wp', 8.0), ('wp', 7.0)]
-== out/media/media-4/media.log
-wikipedia 'Rafflesia arnoldii': 4
-wikipedia 'Rafflesia arnoldii': 2
-wikipedia 'Rafflesia': 2
-wikipedia 'Rafflesia petals macro texture': 0
-commons 'Rafflesia arnoldii giant flower': 0
-openverse 'Rafflesia arnoldii giant flower': 0
-commons 'Rafflesia bloom rainforest floor': 0
-openverse 'Rafflesia bloom rainforest floor': 0
-commons 'Rafflesia petals macro texture': 0
-openverse 'Rafflesia petals macro texture': 0
+wikipedia 'Alpheidae': 4
+wikipedia 'snapping shrimp claw macro': 0
+wikipedia 'Diving equipment': 2
+wikipedia 'Alpheidae': 2
+commons 'snapping shrimp claw macro': 0
+openverse 'snapping shrimp claw macro': 0
+commons 'cavitation bubble underwater glow': 0
+openverse 'cavitation bubble underwater glow': 0
+commons 'pistol shrimp coral reef': 0
+openverse 'pistol shrimp coral reef': 0
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -191,33 +39,27 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-judge gemini-3.8-flash HTTP 503
-judge gemini-3.8-flash HTTP 503
-judge gemini-3.7-flash HTTP 503
-judge gemini-3.7-flash HTTP 503
-judge gemini-3.6-flash HTTP 503
-judge gemini-3.6-flash HTTP 503
-judge ok via gemini-3.5-flash
-score  7.0 wp    01_wp.jpg | Rafflesia_arnoldii,_Sumatra.jpg - LukeTriton (CC BY-SA 4.0) 
-score  7.0 wp    03_wp.jpg | Rafflesia arnoldii, Sumatra.jpg - LukeTriton (CC BY-SA 4.0) 
-score  7.0 wp    05_wp.jpg | Rafflesia_arnoldii,_Sumatra.jpg - LukeTriton (CC BY-SA 4.0) 
-score  7.0 wp    07_wp.jpg | Rafflesia_arnoldii_Bengkulu_01.jpg - SofianRafflesia (CC BY-
-score  6.0 wp    04_wp.jpg | Rafflesia arnoldii and buds.JPG - Raphaelhui (talk) (CC BY-S
-score  3.0 wp    02_wp.jpg | Rafflesia.jpg - PlusMinus (CC BY-SA 3.0) via Wikimedia
-score  3.0 wp    06_wp.jpg | Rafflesia.jpg - PlusMinus (CC BY-SA 3.0) via Wikimedia
-score    0 wp    08_wp.jpg | Bunga Rafflesia Di Akar Gantung.jpg - Maizal  (CC BY-SA 4.0)
-slide 4: kept 4 of 8: [('wp', 7.0), ('wp', 7.0), ('wp', 7.0), ('wp', 7.0)]
-== out/media/media-5/media.log
-wikipedia 'Demodex': 1
-wikipedia 'Skin flora': 2
-wikipedia 'Sebaceous gland': 2
-wikipedia 'demodex folliculorum macro': 0
-commons 'demodex mite scanning electron microscope': 0
-openverse 'demodex mite scanning electron microscope': 0
-commons 'eyelash follicle microscopic view': 0
-openverse 'eyelash follicle microscopic view': 0
-commons 'demodex folliculorum macro': 0
-openverse 'demodex folliculorum macro': 0
+judge ok via gemini-3.8-flash
+score  7.0 wp    03_wp.jpg | Betaeopsis aequimanus.JPG - GrahamBould (Public domain) via 
+score  6.0 wp    01_wp.jpg | Alpheus_distinguendus.jpg - OpenCage (CC BY-SA 2.5) via Wiki
+score  6.0 wp    06_wp.jpg | 2011 06 04 Harburg Taucherhelme DSCI5241.JPG - Dr. Karl-Hein
+score  4.0 wp    02_wp.jpg | Alpheus distinguendus.jpg - OpenCage (CC BY-SA 2.5) via Wiki
+score  0.0 wp    04_wp.jpg | Gobi and shrimp.jpg - Steve Childs (CC BY 2.0) via Wikimedia
+score  0.0 wp    05_wp.jpg | Commercial_diving_equipment_at_Eudi_Show_2006_adventuredivin
+score    0 wp    07_wp.jpg | Alpheus_distinguendus.jpg - OpenCage (CC BY-SA 2.5) via Wiki
+score    0 wp    08_wp.jpg | Alpheus distinguendus.jpg - OpenCage (CC BY-SA 2.5) via Wiki
+slide 1: kept 3 of 8: [('wp', 7.0), ('wp', 6.0), ('wp', 6.0)]
+== out/media/media-2/media.log
+wikipedia 'Welwitschia': 4
+wikipedia 'Welwitschia': 2
+wikipedia 'Leaf': 2
+wikipedia 'Fog desert': 2
+commons 'welwitschia mirabilis namib desert': 2
+openverse 'welwitschia mirabilis namib desert': 0
+commons 'welwitschia leaf texture close up': 0
+openverse 'welwitschia leaf texture close up': 0
+commons 'desert plant fog moisture': 0
+openverse 'desert plant fog moisture': 0
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -228,7 +70,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 5 -> ['wp']
+candidates: 12 -> ['cm', 'wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -239,16 +81,165 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 judge gemini-3.8-flash HTTP 503
-judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge ok via gemini-3.8-flash
+score  7.0 wp    01_wp.jpg | Welwitschia_mirabilis(2).jpg - Thomas Schoch (CC BY-SA 3.0) 
+score  7.0 wp    03_wp.jpg | WelwitchiaMale.JPG - Petr Berka (Petrberka) (Public domain) 
+score  7.0 wp    05_wp.jpg | Welwitschia 469-04.jpg - User:Roweromaniak (CC BY-SA 2.5 pl)
+score  7.0 wp    06_wp.jpg | Welwitschia_mirabilis(2).jpg - Thomas Schoch (CC BY-SA 3.0) 
+score  7.0 cm    12_cm.jpg | Welwitschia mirabilis - Namib-Naukluft National Park 03.jpg 
+score  5.0 wp    10_wp.jpg | Nebelbank_in_der_Wüste_Namib_bei_Aus_(2018).jpg - Matthias B
+score  4.0 wp    02_wp.jpg | Probergrothius angolensis closeup 1.jpg - Nanosanchez (CC BY
+score  4.0 wp    07_wp.jpg | Probergrothius angolensis closeup 1.jpg - Nanosanchez (CC BY
+score  3.0 cm    13_cm.jpg | Namib, Welwitschia mirabilis.jpg - Schnobby (CC BY-SA 3.0) v
+score  0.0 wp    08_wp.jpg | Lisc_lipy.jpg - Krzysztof P. Jasiutowicz (CC BY-SA 3.0) via 
+score  0.0 wp    09_wp.jpg | (Ziziphus jujuba) Foliage at Ammuguda 01.jpg - Adityamadhav8
+score  0.0 wp    11_wp.jpg | Aegopodium podagraria1 ies.jpg - Frank Vincentz (CC BY-SA 3.
+slide 2: kept 4 of 12: [('wp', 7.0), ('wp', 7.0), ('wp', 7.0), ('wp', 7.0)]
+== out/media/media-3/media.log
+wikipedia 'Windcatcher': 4
+wikipedia 'Caravanserai': 2
+wikipedia 'Windcatcher': 2
+wikipedia 'Windcatcher': 2
+commons 'yazd windcatcher towers sunset': 0
+openverse 'yazd windcatcher towers sunset': 0
+commons 'inside traditional iranian badgir': 0
+openverse 'inside traditional iranian badgir': 0
+commons 'persian courtyard pool badgir': 0
+openverse 'persian courtyard pool badgir': 0
+key#0: valid
+key#1: INVALID
+key#2: valid
+key#3: valid
+key#4: valid
+key#5: valid
+key#6: valid
+key#7: valid
+key#8: INVALID
+gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
+candidates: 10 -> ['wp']
+key#0: valid
+key#1: INVALID
+key#2: valid
+key#3: valid
+key#4: valid
+key#5: valid
+key#6: valid
+key#7: valid
+key#8: INVALID
+judge ok via gemini-3.8-flash
+score  8.0 wp    01_wp.jpg | Edificios_en_Yazd,_Irán,_2016-09-21,_DD_17.jpg - Diego Delso
+score  8.0 wp    07_wp.jpg | Edificios_en_Yazd,_Irán,_2016-09-21,_DD_17.jpg - Diego Delso
+score  8.0 wp    09_wp.jpg | Edificios_en_Yazd,_Irán,_2016-09-21,_DD_17.jpg - Diego Delso
+score  7.0 wp    02_wp.jpg | Aghazade mansion.jpg - Amir.salehkhah (CC BY-SA 4.0) via Wik
+score  7.0 wp    08_wp.jpg | Aghazade mansion.jpg - Amir.salehkhah (CC BY-SA 4.0) via Wik
+score  7.0 wp    10_wp.jpg | Aghazade mansion.jpg - Amir.salehkhah (CC BY-SA 4.0) via Wik
+score  6.0 wp    04_wp.jpg | Badgir-golestan-palace-tehr.jpg - Nasser-sadeghi (CC BY 3.0)
+score  2.0 wp    05_wp.jpg | Izadkhvast_Caravanserai_01.jpg - Bernard Gagnon (CC BY-SA 4.
+score  2.0 wp    06_wp.jpg | 20180110 Sultanhani 4496 (40093350601).jpg - Ray Swi-hymn fr
+score  1.0 wp    03_wp.jpg | Ancient Egyptian House miniature showing windcatchers.jpg - 
+slide 3: kept 4 of 10: [('wp', 8.0), ('wp', 8.0), ('wp', 8.0), ('wp', 7.0)]
+== out/media/media-4/media.log
+wikipedia 'Io (moon)': 4
+wikipedia 'Io (moon)': 2
+wikipedia 'Io (moon)': 2
+wikipedia 'Io (moon)': 2
+commons 'jupiter moon io eruption': 0
+openverse 'jupiter moon io eruption': 0
+commons 'io moon sulfur surface': 0
+openverse 'io moon sulfur surface': 0
+commons 'jupiter and io planet space': 2
+openverse 'jupiter and io planet space': 2
+key#0: valid
+key#1: INVALID
+key#2: valid
+key#3: valid
+key#4: valid
+key#5: valid
+key#6: valid
+key#7: valid
+key#8: INVALID
+gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
+candidates: 15 -> ['cm', 'nasa', 'ov', 'wp']
+key#0: valid
+key#1: INVALID
+key#2: valid
+key#3: valid
+key#4: valid
+key#5: valid
+key#6: valid
+key#7: valid
+key#8: INVALID
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge ok via gemini-3.7-flash
+score  9.0 cm    20_cm.jpg | Jupiter and Io as seen by Voyager 1.jpg - Don Davis (Public 
+score  8.0 wp    01_wp.jpg | Io_highest_resolution_natural_color.png - NASA (Public domai
+score  8.0 wp    06_wp.jpg | Io_highest_resolution_natural_color.png - NASA (Public domai
+score  8.0 wp    09_wp.jpg | Io_highest_resolution_natural_color.png - NASA (Public domai
+score  8.0 wp    12_wp.jpg | Io_highest_resolution_natural_color.png - NASA (Public domai
+score  8.0 ov    23_ov.jpg | Io - Forsetius (CC BY) via Openverse
+score  4.0 wp    03_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
+score  4.0 wp    08_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
+score  4.0 wp    11_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
+score  4.0 wp    14_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
+score  3.0 cm    21_cm.jpg | Impossible Portrait- Jupiter and Io (Cassini), Earth (Rosett
+score  3.0 ov    22_ov.jpg | Io and Jupiter - Forsetius (CC BY) via Openverse
+score  1.0 wp    04_wp.jpg | Crab Nebula.jpg - NASA, ESA, J. Hester and A. Loll (Arizona 
+score  1.0 wp    05_wp.jpg | Earth-moon.jpg - Apollo 8 crewmember Bill Anders (Public dom
+score  0.0 nasa  24_nasav.mp4 | NASA Science Live: Juno Spacecraft Makes Historic Flybys of 
+slide 4: kept 4 of 15: [('cm', 9.0), ('wp', 8.0), ('wp', 8.0), ('wp', 8.0)]
+== out/media/media-5/media.log
+wikipedia 'Glass frog': 4
+wikipedia 'Hummingbird': 2
+wikipedia 'Glass frog': 2
+wikipedia 'Glass frog': 2
+commons 'glass frog translucent belly macro': 0
+openverse 'glass frog translucent belly macro': 0
+commons 'glass frog rainforest leaf': 1
+openverse 'glass frog rainforest leaf': 0
+commons 'glass frog transparent organs': 2
+openverse 'glass frog transparent organs': 1
+key#0: valid
+key#1: INVALID
+key#2: valid
+key#3: valid
+key#4: valid
+key#5: valid
+key#6: valid
+key#7: valid
+key#8: INVALID
+gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
+candidates: 14 -> ['cm', 'ov', 'wp']
+key#0: valid
+key#1: INVALID
+key#2: valid
+key#3: valid
+key#4: valid
+key#5: valid
+key#6: valid
+key#7: valid
+key#8: INVALID
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.8-flash HTTP 503
 judge gemini-3.7-flash HTTP 503
 judge gemini-3.7-flash HTTP 503
 judge ok via gemini-3.6-flash
-score  8.0 wp    04_wp.jpg | Demodex mite 1.JPG - Joel Mills (CC BY-SA 3.0) via Wikimedia
-score  3.0 wp    09_wp.jpg | Base of Pilosebaceous Unit 10x.JPG - Kilbad (Public domain) 
-score  2.0 wp    08_wp.jpg | 407 Sebaceous Glands.jpg - OpenStax College (CC BY 3.0) via 
-score  1.0 wp    05_wp.jpg | Skin_Microbiome20169-300.jpg - Darryl Leja, NHGRI (Public do
-score  1.0 wp    07_wp.jpg | Skin Microbiome20161-300.jpg - Jane Ades, NHGRI (Public doma
-slide 5: kept 1 of 5: [('wp', 8.0)]
+score 10.0 ov    20_ov.jpg | Glass frog by Geoff Gallice from Gainesville, FL,  - USFWS H
+score  8.0 cm    17_cm.jpg | Pequeña transparencia del bosque.jpg - Jhon Barrera (CC BY-S
+score  8.0 cm    19_cm.jpg | Cochranella pulverata Powdered glass frog.jpg - Brian Gratwi
+score  7.0 wp    04_wp.jpg | Glass frog CR.jpg - JurriaanH (CC BY-SA 3.0) via Wikimedia
+score  7.0 wp    12_wp.jpg | Glass frog CR.jpg - JurriaanH (CC BY-SA 3.0) via Wikimedia
+score  7.0 wp    16_wp.jpg | Glass frog CR.jpg - JurriaanH (CC BY-SA 3.0) via Wikimedia
+score  6.0 wp    03_wp.jpg | Glass frog2.jpg - The original uploader was Froggydarb at En
+score  6.0 wp    05_wp.jpg | Glass frogs.jpg - Sanjay Acharya (CC BY-SA 4.0) via Wikimedi
+score  6.0 wp    11_wp.jpg | Glass frog2.jpg - The original uploader was Froggydarb at En
+score  6.0 wp    15_wp.jpg | Glass frog2.jpg - The original uploader was Froggydarb at En
+score  2.0 cm    18_cm.jpg | Glass frog - Cibelle de Castro Pedroso.jpg - Cibelle de Cast
+score  0.0 wp    06_wp.jpg | Variegated golden frog (Mantella baroni) Ranomafana.jpg - Ch
+score  0.0 wp    07_wp.jpg | Trinidad_and_Tobago_hummingbirds_composite.jpg - Charles J. 
+score  0.0 wp    08_wp.jpg | Allen's Hummingbird Nest (8563916462).jpg - Mike's Birds fro
+slide 5: kept 4 of 14: [('ov', 10.0), ('cm', 8.0), ('cm', 8.0), ('wp', 7.0)]
 == out/media/media-6/media.log
 hook/outro: visuals come from the fact slides
 == out/tts/tts-0/tts.log
@@ -261,7 +252,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 304400 bytes)
+TTS ok (key idx 0, schema 0, 376400 bytes)
 == out/tts/tts-1/tts.log
 key#0: valid
 key#1: INVALID
@@ -272,7 +263,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 454640 bytes)
+TTS ok (key idx 0, schema 0, 376880 bytes)
 == out/tts/tts-2/tts.log
 key#0: valid
 key#1: INVALID
@@ -283,7 +274,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 458480 bytes)
+TTS ok (key idx 0, schema 0, 557360 bytes)
 == out/tts/tts-3/tts.log
 key#0: valid
 key#1: INVALID
@@ -294,7 +285,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 477200 bytes)
+TTS ok (key idx 0, schema 0, 488240 bytes)
 == out/tts/tts-4/tts.log
 key#0: valid
 key#1: INVALID
@@ -305,7 +296,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 470000 bytes)
+TTS ok (key idx 0, schema 0, 462800 bytes)
 == out/tts/tts-5/tts.log
 key#0: valid
 key#1: INVALID
@@ -316,7 +307,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 482000 bytes)
+TTS ok (key idx 0, schema 0, 434960 bytes)
 == out/tts/tts-6/tts.log
 key#0: valid
 key#1: INVALID
@@ -327,4 +318,4 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 345680 bytes)
+TTS ok (key idx 0, schema 0, 319760 bytes)
