@@ -1,17 +1,24 @@
 == out/logs/assemble.log
-total 49.7s, slides [4.8, 7.5, 6.0, 9.4, 6.1, 10.9, 4.9]
-slide 1: 2 judged assets
-slide 2: 1 judged assets
-slide 3: 3 judged assets
-slide 4: 1 judged assets
-slide 5: 1 judged assets
+total 64.6s, slides [7.1, 8.2, 10.4, 11.0, 10.0, 10.8, 7.0]
+slide 1: 4 judged assets
+slide 2: 2 judged assets
+slide 3: 2 judged assets
+slide 4: 2 judged assets
+slide 5: 3 judged assets
 ffmpeg exit 0
 == out/media/media-0/media.log
 hook/outro: visuals come from the fact slides
 == out/media/media-1/media.log
-wikipedia 'Honey Jar Project': 0
-commons 'honey jar': 0
-openverse 'honey jar': 2
+wikipedia 'Flamingo': 4
+wikipedia 'List of United States Christmas television episodes': 0
+wikipedia 'Bird': 2
+wikipedia 'grey flamingo chick newborn next to pink adult': 0
+commons 'flamingos bright pink feathers close up portrait': 0
+openverse 'flamingos bright pink feathers close up portrait': 0
+commons 'flamingos flock standing in blue lake water daylight': 0
+openverse 'flamingos flock standing in blue lake water daylight': 0
+commons 'grey flamingo chick newborn next to pink adult': 0
+openverse 'grey flamingo chick newborn next to pink adult': 0
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -22,36 +29,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 2 -> ['ov']
-key#0: valid
-key#1: INVALID
-key#2: valid
-key#3: valid
-key#4: valid
-key#5: valid
-key#6: valid
-key#7: valid
-key#8: INVALID
-judge gemini-3.8-flash HTTP 503
-judge ok via gemini-3.8-flash
-score  9.0 ov    01_ov.jpg | Small Honey Jar with Honeycomb - Alabama Extension (CC CC0) 
-score  7.0 ov    02_ov.jpg | Big Honey Jar - Alabama Extension (CC CC0) via Openverse
-slide 1: kept 2 of 2: [('ov', 9.0), ('ov', 7.0)]
-== out/media/media-2/media.log
-wikipedia 'octopus': 4
-commons 'octopus': 0
-openverse 'octopus': 2
-key#0: valid
-key#1: INVALID
-key#2: valid
-key#3: valid
-key#4: valid
-key#5: valid
-key#6: valid
-key#7: valid
-key#8: INVALID
-gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 6 -> ['ov', 'wp']
+candidates: 6 -> ['wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -64,18 +42,75 @@ key#8: INVALID
 judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
 judge gemini-3.8-flash HTTP 503
 judge gemini-3.7-flash HTTP 503
-judge ok via gemini-3.7-flash
-score  8.0 wp    01_wp.jpg | Octopus2.jpg - albert kok (CC BY-SA 3.0) via Wikimedia
-score  3.0 wp    04_wp.jpg | Argonauta argo Merculiano.jpg - Comingio Merculiano (1845–19
-score  3.0 wp    06_wp.jpg | Bathypolypus valdiviae.jpg - Ewald Heinrich Rübsaamen (Publi
-score  2.0 wp    02_wp.jpg | AMI - Oktopusvase.jpg - Wolfgang Sauber (Public domain) via 
-score  0.0 ov    07_ov.jpg | Octopus stinkhorn.(Clathrus archeri) - Bernard Spragg (CC PD
-score  0.0 ov    08_ov.jpg | Octopus Fungi. - Bernard Spragg (CC PDM) via Openverse
-slide 2: kept 1 of 6: [('wp', 8.0)]
+judge gemini-3.7-flash HTTP 503
+judge gemini-3.6-flash HTTP 503
+judge ok via gemini-3.6-flash
+score  7.0 wp    03_wp.jpg | Chilean Flamingo Feeding.jpg - Sanjay Acharya (CC BY-SA 4.0)
+score  6.0 wp    01_wp.jpg | Flamingos_Laguna_Colorada.jpg - Valdiney Pimenta (CC BY 2.0)
+score  6.0 wp    02_wp.jpg | Andean Flamingo, Salta, AR imported from iNaturalist photo 1
+score  6.0 wp    04_wp.jpg | Chilean Flamingo at Los Flamencos National Reserve, Chile.jp
+score  3.0 wp    05_wp.jpg | Kleiber_Flug.jpg - C. Robiller / naturlichter.de (Hyla merid
+score  3.0 wp    06_wp.jpg | 17.6-24-1974-Cuerda-seca-flisepanel.jpg - 
+Unknown authorUnk
+slide 1: kept 4 of 6: [('wp', 7.0), ('wp', 6.0), ('wp', 6.0), ('wp', 6.0)]
+== out/media/media-2/media.log
+wikipedia 'Hormuz Island': 4
+wikipedia 'Yanbu': 2
+wikipedia 'Majara Residence': 2
+wikipedia 'Asafoetida': 2
+commons 'hormuz island red beach turquoise sea iran': 0
+openverse 'hormuz island red beach turquoise sea iran': 0
+commons 'red earth ochre soil mountain hormuz island': 0
+openverse 'red earth ochre soil mountain hormuz island': 0
+commons 'persian red spice soil held in hand hormuz': 0
+openverse 'persian red spice soil held in hand hormuz': 0
+key#0: valid
+key#1: INVALID
+key#2: valid
+key#3: valid
+key#4: valid
+key#5: valid
+key#6: valid
+key#7: valid
+key#8: INVALID
+gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
+candidates: 10 -> ['wp']
+key#0: valid
+key#1: INVALID
+key#2: valid
+key#3: valid
+key#4: valid
+key#5: valid
+key#6: valid
+key#7: valid
+key#8: INVALID
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge ok via gemini-3.6-flash
+score  7.0 wp    05_wp.jpg | Hormuz Island beach.jpg - FAZEL77 (photo by : Fazel.Mabeyni)
+score  6.0 wp    01_wp.jpg | Iran's_Rainbow_Island.jpeg - NASA Earth Observatory image by
+score  5.0 wp    09_wp.jpg | Tahmineh_Monzavi_Photo_Majara_Residence_Hormuz_Iran_View_fro
+score  4.0 wp    03_wp.jpg | Beach of the Sculpture valley in Hormoz Island.jpg - Mimnoon
+score  4.0 wp    10_wp.jpg | Hormuz Island, Nowruz 2018 (13970104000144636574821467817933
+score  2.0 wp    02_wp.jpg | Atlas-de-lazaro-luis Cidade de Qatar.jpg - Verride (CC BY-SA
+score  2.0 wp    07_wp.jpg | Home in Yanbu City - panoramio.jpg - Mahmoud Farrag (CC BY 3
+score  2.0 wp    08_wp.jpg | RCYCI COLLEGES FEMALE CAMPUS-16.jpg - KhaledHamidEid (CC BY-
+score  2.0 wp    11_wp.jpg | Asa foetida Kaempfer.jpg - Engelbert Kaempfer (Public domain
+score  2.0 wp    12_wp.jpg | Asafoetida.jpg - unknown (CC BY-SA 3.0) via Wikimedia
+slide 2: kept 2 of 10: [('wp', 7.0), ('wp', 6.0)]
 == out/media/media-3/media.log
-wikipedia 'Venus (planet)': 4
-commons 'Venus planet': 0
-openverse 'Venus planet': 2
+wikipedia 'Titan (moon)': 4
+wikipedia 'Atmosphere of Titan': 2
+wikipedia 'Exploration of Saturn': 2
+wikipedia 'Climate of Mars': 2
+commons 'titan moon surface liquid methane lake saturn sky': 0
+openverse 'titan moon surface liquid methane lake saturn sky': 0
+commons 'saturn planet ring seen from titan liquid ocean surface': 0
+openverse 'saturn planet ring seen from titan liquid ocean surface': 0
+commons 'methane rain storm falling on alien titan landscape': 0
+openverse 'methane rain storm falling on alien titan landscape': 0
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -86,7 +121,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 9 -> ['nasa', 'ov', 'wp']
+candidates: 13 -> ['nasa', 'wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -98,21 +133,34 @@ key#7: valid
 key#8: INVALID
 judge gemini-3.8-flash HTTP 503
 judge gemini-3.8-flash HTTP 503
-judge ok via gemini-3.7-flash
-score  8.0 wp    01_wp.jpg | Venus_Mariner_10_true_color.png - Geobica (Public domain) vi
-score  4.0 nasa  09_nasa.jpg | Venus - Eistla Region - NASA (public domain)
-score  4.0 nasa  10_nasav.mp4 | NASA's Return to Venus - NASA (public domain)
-score  3.0 nasa  08_nasa.jpg | Venus Transit Event - NASA (public domain)
-score  2.0 ov    05_ov.jpg | BepiColombo skims past Venus - europeanspaceagency (CC BY-SA
-score  1.0 wp    02_wp.jpg | Crab Nebula.jpg - NASA, ESA, J. Hester and A. Loll (Arizona 
-score  1.0 wp    03_wp.jpg | Dresden Codex p09.jpg - Unknown authorUnknown author (Public
-score  1.0 ov    07_ov.jpg | Venus, Earth and the Milky Way photographed by NAS - freespa
-score  0.0 wp    04_wp.jpg | Earth-moon.jpg - Apollo 8 crewmember Bill Anders (Public dom
-slide 3: kept 3 of 9: [('wp', 8.0), ('nasa', 4.0), ('nasa', 4.0)]
+judge gemini-3.7-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge ok via gemini-3.6-flash
+score  7.0 nasa  14_nasa.jpg | Titan's Rimmed Lakes (Artist's Concept) - NASA (public domai
+score  6.0 nasa  13_nasa.jpg | Northern Summer on Titan - NASA (public domain)
+score  5.0 wp    01_wp.jpg | Titan_in_true_color_by_Kevin_M._Gill.jpg - NASA/JPL-Caltech/
+score  5.0 wp    06_wp.jpg | Titan-Complex_'Anti-greenhouse'.jpg - unknown (Public domain
+score  5.0 wp    08_wp.jpg | Cassini_Saturn_Orbit_Insertion.jpg - NASA/JPL (Public domain
+score  4.0 wp    10_wp.jpg | 8423 20181 1saturn2016.jpg - Credit: NASA/JPL-Caltech/SSI (P
+score  4.0 wp    11_wp.jpg | Mars2020_-_Sol_738_-_NavLeft_-_Flickr_-_Kevin_M._Gill.png - 
+score  3.0 wp    03_wp.jpg | Caspar Netscher - Christiaan Huygens, the astronomer, 1671.j
+score  3.0 wp    04_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
+score  3.0 wp    05_wp.jpg | Crab Nebula.jpg - NASA, ESA, J. Hester and A. Loll (Arizona 
+score  3.0 wp    07_wp.jpg | Chaotic Clouds of Jupiter.jpg - NASA/JPL-Caltech/SwRI/MSSS/G
+score  3.0 wp    12_wp.jpg | ESP 039721 1400mantlelayers.jpg - Jim Secosky modified NASA 
+score  3.0 nasa  15_nasav.mp4 | Propylene on Titan - NASA (public domain)
+slide 3: kept 2 of 13: [('nasa', 7.0), ('nasa', 6.0)]
 == out/media/media-4/media.log
-wikipedia 'banana': 4
-commons 'banana': 0
-openverse 'banana': 2
+wikipedia 'Wombat': 4
+wikipedia 'wombat close up cute furry animal grass': 0
+wikipedia 'San Diego Zoo': 2
+wikipedia 'Features of the Marvel Cinematic Universe': 2
+commons 'wombat close up cute furry animal grass': 0
+openverse 'wombat close up cute furry animal grass': 0
+commons 'wombat walking on rocks sunny outdoor nature': 0
+openverse HTTP 403
+commons 'cube shaped rocks geometry in natural nature setting': 0
+openverse 'cube shaped rocks geometry in natural nature setting': 0
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -123,7 +171,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 6 -> ['ov', 'wp']
+candidates: 8 -> ['wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -133,18 +181,31 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-judge ok via gemini-3.8-flash
-score  3.0 wp    05_wp.jpg | Arapaima on a plate.jpg - Manuelito2021consupadre (CC BY-SA 
-score  2.0 wp    02_wp.jpg | 14-QWSTION-BANANATEX-STRIPPING-LAUSCHSICHT.jpg - BANANATEX (
-score  2.0 wp    04_wp.jpg | Acta Eruditorum - III musa arabum pala plinii, 1734 – BEIC 1
-score  0.0 wp    03_wp.jpg | 48-QWSTION-BANANATEX-LOOM-LAUSCHSICHT.jpg - BANANATEX (CC BY
-score  0.0 ov    07_ov.jpg | Marines attached to 23rd Marines rest at front aft - Signal 
-score  0.0 ov    08_ov.jpg | Banana Beach - Axel Bührmann (CC PDM) via Openverse
-slide 4: kept 0 of 6: []
+judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge ok via gemini-3.6-flash
+score  7.0 wp    01_wp.jpg | Vombatus_ursinus_-Maria_Island_National_Park.jpg - JJ Harris
+score  7.0 wp    05_wp.jpg | Vombatus ursinus -Maria Island National Park.jpg - JJ Harris
+score  4.0 wp    02_wp.jpg | Diprotodon optatum (2).jpg - Creator:Dmitry Bogdanov (CC BY 
+score  3.0 wp    03_wp.jpg | Fatso at Olympic Park.jpg - Saberwyn (CC BY-SA 3.0) via Wiki
+score  3.0 wp    06_wp.jpg | San_Diego_Zoo_Entrance_.jpg - Andrewjames954 (CC BY-SA 4.0) 
+score  3.0 wp    08_wp.jpg | Bai yun giant panda.jpg - Mfield, Matthew Field, http://www.
+score  2.0 wp    09_wp.jpg | Atrium, Atlanta Marriott Marquis Hotel, Atlanta, GA (3359763
+score  2.0 wp    10_wp.jpg | Brygga i Tønsberg.JPG - Helge Høifødt (CC BY-SA 3.0) via Wik
+slide 4: kept 2 of 8: [('wp', 7.0), ('wp', 7.0)]
 == out/media/media-5/media.log
-wikipedia 'Qajar Iran': 4
-commons 'qanat Iran': 0
-openverse 'qanat Iran': 0
+wikipedia 'Eucalyptus deglupta': 4
+wikipedia 'eucalyptus deglupta colorful rainbow tree trunk bark close up': 0
+wikipedia 'Natural dye': 2
+wikipedia 'peeling bark eucalyptus deglupta vivid neon natural colors': 0
+commons 'eucalyptus deglupta colorful rainbow tree trunk bark close up': 0
+openverse 'eucalyptus deglupta colorful rainbow tree trunk bark close up': 0
+commons 'rainbow eucalyptus tree forest tropical sunlight': 0
+openverse 'rainbow eucalyptus tree forest tropical sunlight': 0
+commons 'peeling bark eucalyptus deglupta vivid neon natural colors': 0
+openverse 'peeling bark eucalyptus deglupta vivid neon natural colors': 0
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -155,7 +216,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 4 -> ['wp']
+candidates: 6 -> ['wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -166,15 +227,17 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 judge gemini-3.8-flash HTTP 503
-judge ok via gemini-3.8-flash
-score  0.0 wp    01_wp.jpg | Battle Between Persians and Russians - State Hermitage Museu
-score  0.0 wp    02_wp.jpg | Brooklyn Museum - Mozaffar al-Din Shah and Attendants Seated
-score  0.0 wp    05_wp.jpg | Golestan Palace Album No. 1417-2.jpg - 
-Unknown photographer
-score  0.0 wp    06_wp.jpg | Gulistan-Treaty.jpg - en:User:Siamax
-
-Original uploader was 
-slide 5: kept 0 of 4: []
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
+judge ok via gemini-3.6-flash
+score  7.0 wp    03_wp.jpg | Eucalyptus deglupta Blume-1.jpg - WoreczkoJan (CC BY 4.0) vi
+score  6.0 wp    01_wp.jpg | EucalyptusDeglupta_TallTree.jpg - Bruceanthro (CC0) via Wiki
+score  6.0 wp    02_wp.jpg | EucalyptusDeglupta TallTree.jpg - Bruceanthro (CC0) via Wiki
+score  4.0 wp    04_wp.jpg | Eucalyptus deglupta Blume (Maui).jpg - WoreczkoJan (CC BY 4.
+score  2.0 wp    05_wp.jpg | Naturally_dyed_skeins.jpg - Madison60 (CC BY-SA 3.0) via Wik
+score    0 wp    06_wp.jpg | Calca dyeing.jpg - AnnaRomanov8 (CC0) via Wikimedia
+slide 5: kept 3 of 6: [('wp', 7.0), ('wp', 6.0), ('wp', 6.0)]
 == out/media/media-6/media.log
 hook/outro: visuals come from the fact slides
 == out/tts/tts-0/tts.log
@@ -187,8 +250,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS HTTP 503: {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later
-TTS ok (key idx 1, schema 0, 209360 bytes)
+TTS ok (key idx 0, schema 0, 321680 bytes)
 == out/tts/tts-1/tts.log
 key#0: valid
 key#1: INVALID
@@ -199,7 +261,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 340880 bytes)
+TTS ok (key idx 0, schema 0, 374000 bytes)
 == out/tts/tts-2/tts.log
 key#0: valid
 key#1: INVALID
@@ -210,7 +272,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 269360 bytes)
+TTS ok (key idx 0, schema 0, 478160 bytes)
 == out/tts/tts-3/tts.log
 key#0: valid
 key#1: INVALID
@@ -221,7 +283,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 431120 bytes)
+TTS ok (key idx 0, schema 0, 507440 bytes)
 == out/tts/tts-4/tts.log
 key#0: valid
 key#1: INVALID
@@ -232,7 +294,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 270320 bytes)
+TTS ok (key idx 0, schema 0, 460880 bytes)
 == out/tts/tts-5/tts.log
 key#0: valid
 key#1: INVALID
@@ -243,8 +305,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS HTTP 503: {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later
-TTS ok (key idx 1, schema 0, 503600 bytes)
+TTS ok (key idx 0, schema 0, 497360 bytes)
 == out/tts/tts-6/tts.log
 key#0: valid
 key#1: INVALID
@@ -255,5 +316,4 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS HTTP 503: {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later
-TTS ok (key idx 1, schema 0, 215600 bytes)
+TTS ok (key idx 0, schema 0, 314000 bytes)
