@@ -1,24 +1,17 @@
 == out/logs/assemble.log
-total 67.9s, slides [6.8, 10.3, 10.1, 11.6, 9.9, 11.5, 7.8]
-slide 1: 4 judged assets
-slide 2: 4 judged assets
-slide 3: 2 judged assets
-slide 4: 4 judged assets
-slide 5: 4 judged assets
+total 49.7s, slides [4.8, 7.5, 6.0, 9.4, 6.1, 10.9, 4.9]
+slide 1: 2 judged assets
+slide 2: 1 judged assets
+slide 3: 3 judged assets
+slide 4: 1 judged assets
+slide 5: 1 judged assets
 ffmpeg exit 0
 == out/media/media-0/media.log
 hook/outro: visuals come from the fact slides
 == out/media/media-1/media.log
-wikipedia 'Axolotl': 4
-wikipedia 'Axolotl': 2
-wikipedia 'Lake Patzcuaro salamander': 2
-wikipedia 'Axolotl': 2
-commons 'axolotl face close up': 0
-openverse 'axolotl face close up': 0
-commons 'wild axolotl swimming': 0
-openverse 'wild axolotl swimming': 0
-commons 'axolotl regenerating limb': 0
-openverse 'axolotl regenerating limb': 0
+wikipedia 'Honey Jar Project': 0
+commons 'honey jar': 0
+openverse 'honey jar': 2
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -29,7 +22,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 10 -> ['wp']
+candidates: 2 -> ['ov']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -39,30 +32,15 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge gemini-3.8-flash HTTP 503
 judge ok via gemini-3.8-flash
-score  8.0 wp    08_wp.jpg | Ambystoma dumerilii 2.jpg - Pito22 (CC BY-SA 4.0) via Wikime
-score  7.0 wp    04_wp.jpg | Axolot's gills (Ambystoma mexicanum).jpg - Andrea massagli (
-score  7.0 wp    07_wp.jpg | MX._Achoque_o_ajolote_de_Pátzcuaro_-_Ambystoma_dumerilii_(3)
-score  6.0 wp    01_wp.jpg | Axolotl_ganz.jpg - LoKiLeCh (CC BY-SA 3.0) via Wikimedia
-score  6.0 wp    02_wp.jpg | Ambystoma mexicanum at Vancouver Aquarium.jpg - ZeWrestler (
-score  6.0 wp    05_wp.jpg | Axolotl_ganz.jpg - LoKiLeCh (CC BY-SA 3.0) via Wikimedia
-score  6.0 wp    06_wp.jpg | Ambystoma mexicanum at Vancouver Aquarium.jpg - ZeWrestler (
-score  6.0 wp    09_wp.jpg | Axolotl_ganz.jpg - LoKiLeCh (CC BY-SA 3.0) via Wikimedia
-score  6.0 wp    10_wp.jpg | Ambystoma mexicanum at Vancouver Aquarium.jpg - ZeWrestler (
-score  3.0 wp    03_wp.jpg | Ambystomas.jpg - Regina Kolyanovska (CC BY-SA 3.0) via Wikim
-slide 1: kept 4 of 10: [('wp', 8.0), ('wp', 7.0), ('wp', 7.0), ('wp', 6.0)]
+score  9.0 ov    01_ov.jpg | Small Honey Jar with Honeycomb - Alabama Extension (CC CC0) 
+score  7.0 ov    02_ov.jpg | Big Honey Jar - Alabama Extension (CC CC0) via Openverse
+slide 1: kept 2 of 2: [('ov', 9.0), ('ov', 7.0)]
 == out/media/media-2/media.log
-wikipedia 'Olympus Mons': 4
-wikipedia 'Olympus Mons': 2
-wikipedia 'Water on Mars': 2
-wikipedia 'Mount Everest': 2
-commons 'Olympus Mons Mars orbiter': 0
-openverse 'Olympus Mons Mars orbiter': 1
-commons 'Mars landscape red rocks': 0
-openverse 'Mars landscape red rocks': 2
-commons 'Mount Everest comparison': 0
-openverse 'Mount Everest comparison': 0
+wikipedia 'octopus': 4
+commons 'octopus': 0
+openverse 'octopus': 2
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -73,7 +51,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 15 -> ['nasa', 'ov', 'wp']
+candidates: 6 -> ['ov', 'wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -84,35 +62,20 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
-judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.7-flash HTTP 503
 judge ok via gemini-3.7-flash
-score  9.0 ov    16_ov.jpg | Mars - Olympus Mons and Tharsis Montes - Hope Miss - Andrea 
-score  8.0 wp    01_wp.jpg | Olympus_Mons_-_ESA_Mars_Express_-_Flickr_-_Andrea_Luck.png -
-score  8.0 wp    05_wp.jpg | Olympus_Mons_-_ESA_Mars_Express_-_Flickr_-_Andrea_Luck.png -
-score  8.0 wp    09_wp.jpg | Mt._Everest_from_Gokyo_Ri_November_5,_2012.jpg - Rdevany (CC
-score  6.0 wp    03_wp.jpg | Olympus Mons PIA02806.jpg - NASA/MOLA Science Team (original
-score  5.0 wp    04_wp.jpg | Olympus Mons THEMIS 0.5.jpg - NASA / JPL-Caltech / Arizona S
-score  3.0 ov    21_ov.jpg | Varied Types of Rock in a Crater in Eos Chasma - UAHiRISE (N
-score  3.0 ov    22_ov.jpg | Mars - Orbit 21688 - Moon's galaxy (CC BY-SA) via Openverse
-score  2.0 wp    07_wp.jpg | Plan_view_of_Korolev_crater.jpg - ESA/DLR/FU Berlin (CC BY-S
-score  1.0 wp    02_wp.jpg | 44828 2030lavaflow.jpg - Jim Secosky modified NASA image.  N
-score  1.0 wp    06_wp.jpg | 44828 2030lavaflow.jpg - Jim Secosky modified NASA image.  N
-score  1.0 wp    08_wp.jpg | 07-ml-3-soil-mosaic-B019R1 br.jpg - NASA/JPL/Cornell/USGS (P
-score  1.0 nasa  23_nasa.jpg | Olympus Mons - NASA (public domain)
-score  1.0 nasa  24_nasa.jpg | Olympus Mons - NASA (public domain)
-score  0.0 wp    10_wp.jpg | "Papers relating to the Himalaya and Mount Everest" in Proce
-slide 2: kept 4 of 15: [('ov', 9.0), ('wp', 8.0), ('wp', 8.0), ('wp', 8.0)]
+score  8.0 wp    01_wp.jpg | Octopus2.jpg - albert kok (CC BY-SA 3.0) via Wikimedia
+score  3.0 wp    04_wp.jpg | Argonauta argo Merculiano.jpg - Comingio Merculiano (1845–19
+score  3.0 wp    06_wp.jpg | Bathypolypus valdiviae.jpg - Ewald Heinrich Rübsaamen (Publi
+score  2.0 wp    02_wp.jpg | AMI - Oktopusvase.jpg - Wolfgang Sauber (Public domain) via 
+score  0.0 ov    07_ov.jpg | Octopus stinkhorn.(Clathrus archeri) - Bernard Spragg (CC PD
+score  0.0 ov    08_ov.jpg | Octopus Fungi. - Bernard Spragg (CC PDM) via Openverse
+slide 2: kept 1 of 6: [('wp', 8.0)]
 == out/media/media-3/media.log
-wikipedia 'Hormuz Island': 4
-wikipedia 'Timeline of the 2026 Iran war': 2
-wikipedia 'Portuguese India': 2
-wikipedia 'Hormuz Island': 2
-commons 'Hormuz Island red soil beach': 0
-openverse 'Hormuz Island red soil beach': 0
-commons 'red ochre Hormuz spice': 0
-openverse 'red ochre Hormuz spice': 0
-commons 'Hormuz rainbow valley mountains': 0
-openverse 'Hormuz rainbow valley mountains': 0
+wikipedia 'Venus (planet)': 4
+commons 'Venus planet': 0
+openverse 'Venus planet': 2
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -123,7 +86,44 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 10 -> ['wp']
+candidates: 9 -> ['nasa', 'ov', 'wp']
+key#0: valid
+key#1: INVALID
+key#2: valid
+key#3: valid
+key#4: valid
+key#5: valid
+key#6: valid
+key#7: valid
+key#8: INVALID
+judge gemini-3.8-flash HTTP 503
+judge gemini-3.8-flash HTTP 503
+judge ok via gemini-3.7-flash
+score  8.0 wp    01_wp.jpg | Venus_Mariner_10_true_color.png - Geobica (Public domain) vi
+score  4.0 nasa  09_nasa.jpg | Venus - Eistla Region - NASA (public domain)
+score  4.0 nasa  10_nasav.mp4 | NASA's Return to Venus - NASA (public domain)
+score  3.0 nasa  08_nasa.jpg | Venus Transit Event - NASA (public domain)
+score  2.0 ov    05_ov.jpg | BepiColombo skims past Venus - europeanspaceagency (CC BY-SA
+score  1.0 wp    02_wp.jpg | Crab Nebula.jpg - NASA, ESA, J. Hester and A. Loll (Arizona 
+score  1.0 wp    03_wp.jpg | Dresden Codex p09.jpg - Unknown authorUnknown author (Public
+score  1.0 ov    07_ov.jpg | Venus, Earth and the Milky Way photographed by NAS - freespa
+score  0.0 wp    04_wp.jpg | Earth-moon.jpg - Apollo 8 crewmember Bill Anders (Public dom
+slide 3: kept 3 of 9: [('wp', 8.0), ('nasa', 4.0), ('nasa', 4.0)]
+== out/media/media-4/media.log
+wikipedia 'banana': 4
+commons 'banana': 0
+openverse 'banana': 2
+key#0: valid
+key#1: INVALID
+key#2: valid
+key#3: valid
+key#4: valid
+key#5: valid
+key#6: valid
+key#7: valid
+key#8: INVALID
+gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
+candidates: 6 -> ['ov', 'wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -134,72 +134,17 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 judge ok via gemini-3.8-flash
-score  8.0 wp    05_wp.jpg | Hormuz Island beach.jpg - FAZEL77 (photo by : Fazel.Mabeyni)
-score  6.0 wp    03_wp.jpg | Beach of the Sculpture valley in Hormoz Island.jpg - Mimnoon
-score  4.0 wp    01_wp.jpg | Iran's_Rainbow_Island.jpeg - NASA Earth Observatory image by
-score  4.0 wp    15_wp.jpg | Iran's_Rainbow_Island.jpeg - NASA Earth Observatory image by
-score  1.0 wp    02_wp.jpg | Atlas-de-lazaro-luis Cidade de Qatar.jpg - Verride (CC BY-SA
-score  1.0 wp    13_wp.jpg | "Hoz habitu, qui e Lusitanis nobilitate aut dignitate clario
-score  1.0 wp    14_wp.jpg | 1505-21 medio Manuel Goa.jpg - Hispalois (CC BY-SA 4.0) via 
-score  1.0 wp    16_wp.jpg | Atlas-de-lazaro-luis Cidade de Qatar.jpg - Verride (CC BY-SA
-score  0.0 wp    06_wp.jpg | 89-0471 McDonnell Douglas F-15E Strike Eagle (41819235215).j
-score  0.0 wp    12_wp.jpg | DoW releases identity of fallen air defender (9819969).jpg -
-slide 3: kept 2 of 10: [('wp', 8.0), ('wp', 6.0)]
-== out/media/media-4/media.log
-wikipedia 'Cave of the Crystals': 4
-wikipedia 'Cave of the Crystals': 2
-wikipedia 'Journey to the Center of the Earth (attraction)': 1
-wikipedia 'Cave of the Crystals': 2
-commons 'Cave of Crystals Naica': 0
-openverse 'Cave of Crystals Naica': 0
-commons 'selenite crystal giant pillar': 0
-openverse 'selenite crystal giant pillar': 0
-commons 'Naica cave crystals close-up': 0
-openverse 'Naica cave crystals close-up': 0
-key#0: valid
-key#1: INVALID
-key#2: valid
-key#3: valid
-key#4: valid
-key#5: valid
-key#6: valid
-key#7: valid
-key#8: INVALID
-gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 9 -> ['wp']
-key#0: valid
-key#1: INVALID
-key#2: valid
-key#3: valid
-key#4: valid
-key#5: valid
-key#6: valid
-key#7: valid
-key#8: INVALID
-judge gemini-3.8-flash HTTP 503
-judge net error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
-judge ok via gemini-3.7-flash
-score  8.0 wp    01_wp.jpg | Cristales_cueva_de_Naica.JPG - Alexander Van Driessche (CC B
-score  8.0 wp    02_wp.jpg | Cristales cueva de Naica.JPG - Alexander Van Driessche (CC B
-score  8.0 wp    06_wp.jpg | Cristales_cueva_de_Naica.JPG - Alexander Van Driessche (CC B
-score  8.0 wp    08_wp.jpg | JTTCOTE - DisneySea.jpg - Sxkcb (CC BY-SA 4.0) via Wikimedia
-score  8.0 wp    09_wp.jpg | Cristales_cueva_de_Naica.JPG - Alexander Van Driessche (CC B
-score  4.0 wp    03_wp.jpg | Gypsum-209991.jpg - Robert M. Lavinsky (CC BY-SA 3.0) via Wi
-score  2.0 wp    05_wp.jpg | Naica Ubicación de las cuevas en la mina.jpg - Albert Vila (
-score  0.0 wp    07_wp.jpg | Cristales cueva de Naica.JPG - Alexander Van Driessche (CC B
-score    0 wp    10_wp.jpg | Cristales cueva de Naica.JPG - Alexander Van Driessche (CC B
-slide 4: kept 4 of 9: [('wp', 8.0), ('wp', 8.0), ('wp', 8.0), ('wp', 8.0)]
+score  3.0 wp    05_wp.jpg | Arapaima on a plate.jpg - Manuelito2021consupadre (CC BY-SA 
+score  2.0 wp    02_wp.jpg | 14-QWSTION-BANANATEX-STRIPPING-LAUSCHSICHT.jpg - BANANATEX (
+score  2.0 wp    04_wp.jpg | Acta Eruditorum - III musa arabum pala plinii, 1734 – BEIC 1
+score  0.0 wp    03_wp.jpg | 48-QWSTION-BANANATEX-LOOM-LAUSCHSICHT.jpg - BANANATEX (CC BY
+score  0.0 ov    07_ov.jpg | Marines attached to 23rd Marines rest at front aft - Signal 
+score  0.0 ov    08_ov.jpg | Banana Beach - Axel Bührmann (CC PDM) via Openverse
+slide 4: kept 0 of 6: []
 == out/media/media-5/media.log
-wikipedia 'Pando (tree)': 4
-wikipedia 'Pando (tree)': 2
-wikipedia 'Aspen': 2
-wikipedia 'Binary tree': 1
-commons 'Pando aspen forest autumn': 0
-openverse 'Pando aspen forest autumn': 2
-commons 'quaking aspen white trunks': 2
-openverse 'quaking aspen white trunks': 0
-commons 'tree root network illustration': 0
-openverse 'tree root network illustration': 0
+wikipedia 'Qajar Iran': 4
+commons 'qanat Iran': 0
+openverse 'qanat Iran': 0
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -210,7 +155,7 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 gemini image gemini-3.1-flash-image HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota,
-candidates: 13 -> ['cm', 'ov', 'wp']
+candidates: 4 -> ['wp']
 key#0: valid
 key#1: INVALID
 key#2: valid
@@ -221,25 +166,15 @@ key#6: valid
 key#7: valid
 key#8: INVALID
 judge gemini-3.8-flash HTTP 503
-judge gemini-3.8-flash HTTP 503
-judge gemini-3.7-flash HTTP 503
-judge gemini-3.7-flash HTTP 503
-judge gemini-3.6-flash HTTP 503
-judge ok via gemini-3.6-flash
-score  7.0 wp    02_wp.jpg | FallPando02.jpg - J Zapell (Public domain) via Wikimedia
-score  7.0 wp    06_wp.jpg | FallPando02.jpg - J Zapell (Public domain) via Wikimedia
-score  7.0 wp    07_wp.jpg | Snowbowlaspens.jpg - Doug Dolde at English Wikipedia (Public
-score  7.0 ov    10_ov.jpg | 2015-10-13_11-48-51_USA_Fishlake_National_Forest_P - Juhele_
-score  7.0 ov    11_ov.jpg | 2015-10-13_11-47-50_USA_Fishlake_National_Forest_P - Juhele_
-score  6.0 wp    03_wp.jpg | Pando 2021 Official Picture.jpg - Lance Oditt, Friends of Pa
-score  5.0 cm    12_cm.jpg | Quaking Aspen groves dot the landscape between the Kobuk Riv
-score  5.0 cm    13_cm.jpg | White Forest (8485281682).jpg - Western Arctic National Park
-score  4.0 wp    08_wp.jpg | Aspen seedlings at the Coeur d'Alene Nursery (50826119622).j
-score  3.0 wp    01_wp.jpg | Pando_Land_Mass_Outline.jpg - Lance Oditt (CC BY-SA 4.0) via
-score  3.0 wp    04_wp.jpg | Pando Land Mass Outline.jpg - Lance Oditt (CC BY-SA 4.0) via
-score  3.0 wp    05_wp.jpg | Pando_Land_Mass_Outline.jpg - Lance Oditt (CC BY-SA 4.0) via
-score  3.0 wp    09_wp.jpg | Waldburg Ahnentafel.jpg - AnonymousUnknown author (Public do
-slide 5: kept 4 of 13: [('wp', 7.0), ('wp', 7.0), ('wp', 7.0), ('ov', 7.0)]
+judge ok via gemini-3.8-flash
+score  0.0 wp    01_wp.jpg | Battle Between Persians and Russians - State Hermitage Museu
+score  0.0 wp    02_wp.jpg | Brooklyn Museum - Mozaffar al-Din Shah and Attendants Seated
+score  0.0 wp    05_wp.jpg | Golestan Palace Album No. 1417-2.jpg - 
+Unknown photographer
+score  0.0 wp    06_wp.jpg | Gulistan-Treaty.jpg - en:User:Siamax
+
+Original uploader was 
+slide 5: kept 0 of 4: []
 == out/media/media-6/media.log
 hook/outro: visuals come from the fact slides
 == out/tts/tts-0/tts.log
@@ -252,7 +187,8 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 304400 bytes)
+TTS HTTP 503: {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later
+TTS ok (key idx 1, schema 0, 209360 bytes)
 == out/tts/tts-1/tts.log
 key#0: valid
 key#1: INVALID
@@ -263,7 +199,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 471920 bytes)
+TTS ok (key idx 0, schema 0, 340880 bytes)
 == out/tts/tts-2/tts.log
 key#0: valid
 key#1: INVALID
@@ -274,7 +210,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 463280 bytes)
+TTS ok (key idx 0, schema 0, 269360 bytes)
 == out/tts/tts-3/tts.log
 key#0: valid
 key#1: INVALID
@@ -285,7 +221,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 534320 bytes)
+TTS ok (key idx 0, schema 0, 431120 bytes)
 == out/tts/tts-4/tts.log
 key#0: valid
 key#1: INVALID
@@ -296,7 +232,7 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 454160 bytes)
+TTS ok (key idx 0, schema 0, 270320 bytes)
 == out/tts/tts-5/tts.log
 key#0: valid
 key#1: INVALID
@@ -307,7 +243,8 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 531440 bytes)
+TTS HTTP 503: {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later
+TTS ok (key idx 1, schema 0, 503600 bytes)
 == out/tts/tts-6/tts.log
 key#0: valid
 key#1: INVALID
@@ -318,4 +255,5 @@ key#5: valid
 key#6: valid
 key#7: valid
 key#8: INVALID
-TTS ok (key idx 0, schema 0, 354320 bytes)
+TTS HTTP 503: {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later
+TTS ok (key idx 1, schema 0, 215600 bytes)
